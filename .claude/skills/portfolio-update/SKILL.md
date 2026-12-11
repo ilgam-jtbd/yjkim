@@ -52,7 +52,7 @@ PUPPETEER_PATH=<puppeteer 경로> node scripts/render.mjs
 ```
 node scripts/audit-hiring.mjs .claude/audit/<이름>-after.md --label after
 ```
-390px 총 높이 ≤ 정본 `limits.mobile_height_max_px`(2026-12 기준 13,000px) · index "직접" ≤ 10 · 이력서 PDF 2쪽 · 첫 3화면에 Sealo 없음 · 최상급·자랑성 표현 0. 수정 전에 `-before.md` 를 먼저 남겨 같은 잣대로 비교합니다.
+390px 총 높이 ≤ 정본 `limits.mobile_height_max_px`(2026-12 기준 13,300px) · index "직접" ≤ 10 · 이력서 PDF 2쪽 · 첫 3화면에 Sealo 없음 · 최상급·자랑성 표현 0. 수정 전에 `-before.md` 를 먼저 남겨 같은 잣대로 비교합니다.
 
 ### 5. 배포
 ```

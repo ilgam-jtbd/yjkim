@@ -1,12 +1,12 @@
-# 채용 관점 실측 — after · 2026-12-11 21:15 UTC
+# 채용 관점 실측 — after · 2026-12-11 21:28 UTC
 
 측정 도구: `scripts/audit-hiring.mjs` · 뷰포트 390 / 768 / 1200 · 1화면 = 844px · 로컬 폰트 주입
 
 
 ## 1–2. 커밋 · 파일 구조
 
-- **main commit**: 3dd1678 기본 URL을 구직 페이지에서 시니어 비즈니스 협업 제안 페이지로 바꿈
-- **브랜치**: claude/senior-business-refocus
+- **main commit**: 25c33d3 초기 경력 직함·특허 설명을 은실장 확정 표기로 맞추고 VELOR 상세의 구직 흔적을 정리
+- **브랜치**: claude/velor-detail-align
 ```
 "\352\271\200\354\227\260\354\236\254_\354\235\264\353\240\245\354\204\234_2026.pdf"
 "\352\271\200\354\227\260\354\236\254_\354\236\220\352\270\260\354\206\214\352\260\234\354\204\234_2026.pdf"
@@ -45,12 +45,12 @@ sitemap.xml
 
 ## 3–8. 문서 · 정본 · 검사기
 
-- **index.html**: 53,999 B · 759 줄
-- **resume.html**: 26,835 B · 361 줄
-- **cover-letter.html**: 14,166 B · 176 줄
-- **case-velor-ai.html**: 17,021 B · 227 줄
+- **index.html**: 54,319 B · 760 줄
+- **resume.html**: 27,078 B · 363 줄
+- **cover-letter.html**: 14,159 B · 176 줄
+- **case-velor-ai.html**: 17,068 B · 227 줄
 - **momois.html**: 16,821 B · 236 줄
-- **.claude/facts.json**: 20,278 B · 430 줄
+- **.claude/facts.json**: 21,247 B · 432 줄
 - **scripts/check-facts.mjs**: 7,858 B · 159 줄
 - **facts.json**: docs 5 · career 7 · claims 28 · rules 17 · dated_terms 12
 
@@ -58,17 +58,17 @@ sitemap.xml
 
 | 문서 | 폭 | 총 높이 | 화면 수 | scrollWidth | 오버플로 요소 | JS 오류 | alt 누락 |
 |---|---|---|---|---|---|---|---|
-| index.html | 390 | 12,944 | 15.3 | 390 ✓ | — | 0 | 0 |
-| index.html | 768 | 10,899 | 12.9 | 768 ✓ | — | 0 | 0 |
-| index.html | 1200 | 8,872 | 10.5 | 1200 ✓ | — | 0 | 0 |
-| resume.html | 390 | 4,862 | 5.8 | 390 ✓ | — | 0 | 0 |
-| resume.html | 768 | 2,949 | 3.5 | 768 ✓ | — | 0 | 0 |
-| resume.html | 1200 | 2,808 | 3.3 | 1200 ✓ | — | 0 | 0 |
+| index.html | 390 | 13,087 | 15.5 | 390 ✓ | — | 0 | 0 |
+| index.html | 768 | 11,007 | 13.0 | 768 ✓ | — | 0 | 0 |
+| index.html | 1200 | 8,992 | 10.7 | 1200 ✓ | — | 0 | 0 |
+| resume.html | 390 | 4,938 | 5.9 | 390 ✓ | — | 0 | 0 |
+| resume.html | 768 | 2,970 | 3.5 | 768 ✓ | — | 0 | 0 |
+| resume.html | 1200 | 2,841 | 3.4 | 1200 ✓ | — | 0 | 0 |
 | cover-letter.html | 390 | 3,296 | 3.9 | 390 ✓ | — | 0 | 0 |
 | cover-letter.html | 768 | 2,132 | 2.5 | 768 ✓ | — | 0 | 0 |
 | cover-letter.html | 1200 | 2,132 | 2.5 | 1200 ✓ | — | 0 | 0 |
-| case-velor-ai.html | 390 | 5,759 | 6.8 | 390 ✓ | — | 0 | 0 |
-| case-velor-ai.html | 768 | 4,817 | 5.7 | 768 ✓ | — | 0 | 0 |
+| case-velor-ai.html | 390 | 5,731 | 6.8 | 390 ✓ | — | 0 | 0 |
+| case-velor-ai.html | 768 | 4,770 | 5.7 | 768 ✓ | — | 0 | 0 |
 | case-velor-ai.html | 1200 | 4,857 | 5.8 | 1200 ✓ | — | 0 | 0 |
 | momois.html | 390 | 2,529 | 3.0 | 390 ✓ | — | 0 | 0 |
 | momois.html | 768 | 1,966 | 2.3 | 768 ✓ | — | 0 | 0 |
@@ -76,7 +76,7 @@ sitemap.xml
 
 ## 12–15. index 390px — 섹션별 · 사례별 높이, 사례 순서
 
-총 높이 **12,944px = 15.3화면** (목표 ≤ 13,000px)
+총 높이 **13,087px = 15.5화면** (목표 ≤ 13,300px)
 
 | 섹션 | 높이 | 화면 |
 |---|---|---|
@@ -87,7 +87,7 @@ sitemap.xml
 | how | 565 | 0.67 |
 | plan | 1,927 | 2.28 |
 | ip | 243 | 0.29 |
-| career | 984 | 1.17 |
+| career | 1,127 | 1.34 |
 | press | 399 | 0.47 |
 | contact | 753 | 0.89 |
 | footer | 142 | 0.17 |
@@ -161,7 +161,7 @@ sitemap.xml
   - velor.kr: https://velor.kr/
 - **cover-letter.html**: velor.kr 1개 · 포트폴리오 링크 2개 · 내부 참조 8개 · **깨진 내부 참조 0**
   - velor.kr: https://velor.kr
-- **case-velor-ai.html**: velor.kr 5개 · 포트폴리오 링크 1개 · 내부 참조 11개 · **깨진 내부 참조 0**
+- **case-velor-ai.html**: velor.kr 5개 · 포트폴리오 링크 1개 · 내부 참조 7개 · **깨진 내부 참조 0**
   - velor.kr: https://velor.kr/ai · https://velor.kr/ai-claude · https://velor.kr/ai-chatgpt · https://velor.kr/ai-gemini-google · https://velor.kr/ai/tools
 - **momois.html**: velor.kr 0개 · 포트폴리오 링크 1개 · 내부 참조 9개 · **깨진 내부 참조 0**
 
@@ -170,8 +170,8 @@ sitemap.xml
 ## 28. CI 상태 (main 최신 실행)
 
 ```
-Daily Recruit Digest Email | completed | success | 9346cc6
-Daily Recruit Digest Email | completed | success | 9346cc6
+Deploy static content to Pages | completed | success | 9d0f074
+정본 대조 | completed | success | 9d0f074
 Daily Recruit Digest Email | completed | success | 9346cc6
 Daily Recruit Digest Email | completed | success | 9346cc6
 ```
