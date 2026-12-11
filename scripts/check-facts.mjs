@@ -74,7 +74,11 @@ for (const d of F.docs) {
 {
   const D = F.downloads || {};
   for (const d of ['index.html', 'resume.html']) {
-    if (D.resume && !docs[d].includes(D.resume)) fail.push(`${d}: 이력서 내려받기가 정본 Drive 링크(downloads.resume)를 가리키지 않습니다`);
+    // index 는 포트폴리오 PDF, resume 는 이력서 PDF 를 건다 (2026-12-12 은실장 지시 — index 에 이력서 PDF 버튼을 두지 않는다)
+    if (d === 'resume.html' && D.resume && !docs[d].includes(D.resume)) fail.push(`${d}: 이력서 내려받기가 정본 Drive 링크(downloads.resume)를 가리키지 않습니다`);
+    if (d === 'index.html' && D.portfolio && !docs[d].includes(D.portfolio)) fail.push(`${d}: 포트폴리오 내려받기가 정본 Drive 링크(downloads.portfolio)를 가리키지 않습니다`);
+    if (/19ypa-ASIeD5kxV_J2--2vubUOybLctIL|1uwp3MtjCbuPR-3ELRzBrX1ODXNszrivN|1p3s17mdjBkudn5uHaQfJw4yR5nQcnG29/.test(docs[d]))
+      fail.push(`${d}: 웹과 내용이 다른 Drive 원본 PDF(이력서·포트폴리오·자기소개서 구 링크)를 겁니다 — downloads 의 새 파일만 거십시오`);
     for (const [k, pdf] of Object.entries(F.pdfs).filter(([key]) => key.endsWith('.html'))) {
       if (docs[d].includes(`href="${pdf}"`)) fail.push(`${d}: 로컬 PDF "${pdf}" 를 링크합니다 — downloads 의 Drive 링크로 바꾸십시오`);
     }
