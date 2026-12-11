@@ -21,8 +21,8 @@ const bodies = Object.fromEntries(Object.entries(docs).map(([k, v]) => [k, text(
 const known = new Set();
 for (const c of F.career) for (const d of [c.from, c.to]) if (/^\d{4}\.\d{2}$/.test(d)) known.add(d);
 for (const pr of F.press || []) if (pr.date) known.add(pr.date); // 언론 보도 일자도 정본
-// 이력서는 학력·수상 등 정본 밖 연월을 담으므로 index/cover-letter만 엄격 검사
-for (const d of ['index.html', 'cover-letter.html']) {
+// 이력서는 학력·수상 등 정본 밖 연월을 담으므로 index만 엄격 검사
+for (const d of ['index.html']) {
   for (const m of new Set(bodies[d].match(/\b20\d{2}\.\d{2}\b/g) || [])) {
     if (!known.has(m)) fail.push(`${d}: 정본에 없는 연월 "${m}" — .claude/facts.json 의 career 를 먼저 고치십시오`);
   }
@@ -149,6 +149,22 @@ for (const d of F.docs) {
   if (/sealo-offer\.jpg/.test(h)) fail.push('index.html: 고객 모집용 이미지(sealo-offer) 노출');
   const top = (h.match(/<header[\s\S]*?<\/header>/) || [''])[0];
   if (/Sealo|씰로/.test(top)) fail.push('index.html: 첫 화면(hero)에 Sealo 노출');
+}
+
+// 11) 옛 페이지(자기소개서·모모는)는 noindex 이동 안내만 두고 sitemap 에 올리지 않는다 (2026-12-12)
+{
+  let sm = '';
+  try { sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8'); } catch { warn.push('sitemap.xml 없음'); }
+  for (const d of F.legacy_pages || []) {
+    let h = '';
+    try { h = readFileSync(join(ROOT, d), 'utf8'); } catch { continue; }
+    if (!/<meta name="robots" content="noindex/.test(h)) fail.push(`${d}: 옛 페이지에 noindex 가 없습니다 — 이동 안내 페이지로 두십시오`);
+    if (/자기소개서|CSO|CBO|모모는|momois/.test(text(h))) fail.push(`${d}: 옛 페이지 본문이 남아 있습니다 — 이동 안내만 두십시오`);
+    if (sm.includes(d)) fail.push(`sitemap.xml: 옛 페이지 ${d} 가 올라 있습니다`);
+  }
+  for (const d of F.docs) for (const l of F.legacy_pages || []) {
+    if (docs[d].includes(`href="${l}"`)) fail.push(`${d}: 옛 페이지 ${l} 를 링크합니다`);
+  }
 }
 
 const out = (label, arr) => arr.forEach((m) => console.log(`${label} ${m}`));

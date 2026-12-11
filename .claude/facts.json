@@ -207,7 +207,7 @@
     "리더십 범위(scope)는 정본에 값이 있을 때만 표시한다. 조직 규모·보고 라인·예산을 추측해 채우지 않는다.",
     "상단 포지셔닝은 '시니어 비즈니스 · 커머스 · 플랫폼 매칭 | 신사업 파트너 · 사업총괄'이다. 'CSO · CBO 포지션을 찾고 있습니다'·'채용 문의'·'지분 중시' 같은 구직·보상 요구 표현을 쓰지 않는다. 문의 버튼은 '협업 · 사업개발 문의'. ('지분매각 Exit'은 사실이라 쓴다.)",
     "index·resume 금지어: 네이트 · 네이트커뮤니케이션즈 · 네이트판 · 네이트온 · 온딜 · 쇼핑팟 · 네이트 오늘 · 네이트 플레이 · 삼구 · 삼구아이앤씨 · 베네피아 · 이종성 · 피클 · 모모는. 웍스메이트 구버전 수치(25만 · 350억)도 금지. check-facts 가 막는다.",
-    "투자유치는 '누적 100억+' 한 줄로, 파트너십·협상 맥락에 둔다. 90일 섹션은 '파일럿 가설'이며 IR·데이터룸 단계를 두지 않는다.",
+    "투자유치는 '누적 100억+' 한 줄로, 파트너십·협상 맥락에 둔다. 90일 섹션은 '시니어 신사업 BM 4개 + 90일 파일럿 가설'이며 IR·데이터룸 단계를 두지 않는다. BM 문구에 협업 검토 대상 회사의 이름·상품명·수치를 넣지 않는다(2026-12-12).",
     "마케팅 도구(GA4·GTM·서버사이드·SEO/GEO) 나열은 한 줄로. 초기 경력(ATHUB·인터파크·Microsoft)은 하단에 짧게.",
     "사이트 다운로드는 downloads 의 Google Drive 공개 링크만 쓴다. 성적증명서(생년월일·학번 노출)와 Drive 폴더 링크(성적증명서가 함께 보임)는 걸지 않는다.",
     "각 사례와 자문 항목 끝에 '확인 가능한 근거(링크·증빙)'와 '90일 파일럿 적용 포인트'를 한 쌍으로 둔다. 90일 단계마다 근거 사례로 되돌아가는 링크를 둔다.",
@@ -236,13 +236,10 @@
   "docs": [
     "index.html",
     "resume.html",
-    "cover-letter.html",
-    "case-velor-ai.html",
-    "momois.html"
+    "case-velor-ai.html"
   ],
   "pdfs": {
     "resume.html": "김연재_이력서_2026.pdf",
-    "cover-letter.html": "김연재_자기소개서_2026.pdf",
     "resume_pages_max": 2
   },
   "viewports": [
@@ -378,8 +375,8 @@
   ],
   "downloads": {
     "_": "2026-12-12 은실장 지시: 사이트 PDF 는 웹과 같은 내용으로 새로 만든 Drive 파일만 건다. index 는 포트폴리오 PDF, resume 는 이력서 PDF. 자기소개서 PDF 는 어디서도 링크하지 않는다.",
-    "resume": "https://drive.google.com/file/d/1BcHdkcIBp6TbE3s0zWwZwKsCaIPwcvLD/view",
-    "portfolio": "https://drive.google.com/file/d/1RsjMUZVm4esNr52xaGmAcumuuFQOA4Sr/view",
+    "resume": "https://drive.google.com/file/d/12OESEERyygfcUSYQsFO8uMeoMHmfMVWz/view",
+    "portfolio": "https://drive.google.com/file/d/1HITLwP3IkK8p24xxdMd-0RGwg1fdJMse/view",
     "mba_diploma": "https://drive.google.com/file/d/1xLTgGqCBC8ub5ex0p8NHoJT3cRFfdzy8/view",
     "asia_expert_cert": "https://drive.google.com/file/d/1FlJCsCkmGJOqYGSgyaiRa8mZRVk70GjW/view",
     "_excluded": "성적증명서(1YH9tDMu5cgvpHQH67Y6ulBz5V0I9A0W8)는 생년월일·학번이 보여 걸지 않는다. 폴더(1hCIxCLurJ6MTHKv9lx79nwPS6j18Q9dV)도 성적증명서가 같이 보여 걸지 않는다.",
@@ -439,5 +436,10 @@
   },
   "reference": "구성·톤·90일 가설 구조 기준: 은실장 지정 Pickle 페이지 '김연재 · 시니어 비즈니스 포트폴리오'(2026-12-12 열람, 수치는 정본과 일치). 가설 A·B·C + 첫 검증·지표, 90일 진단→파일럿→판단, '판단은 데이터로, 실행은 작게, 확장은 검증 뒤에.'",
   "_athub": "2026-12 은실장 지시: Smart Wisdom·ATHUB 직함은 '총괄'(이사·대표이사 표기 쓰지 않음). 특허 10-0468514 설명은 '지능화된 에이전트 · 대화형 메신저'로 통일. ATHUB 한 줄 = 통신사 무선 콘텐츠 컨설팅 · 특허 10-0468514 · Microsoft 파트너 금상.",
-  "_early_split": "2026-12-12 은실장 지정 기간: ㈜인터파크 솔루션사업부 팀장 2000.10 – 2002.11 / 한국 Microsoft R&D 연구원 1999.02 – 2000.09. (이전의 '위 기간 중' 표기 폐기)"
+  "_early_split": "2026-12-12 은실장 지정 기간: ㈜인터파크 솔루션사업부 팀장 2000.10 – 2002.11 / 한국 Microsoft R&D 연구원 1999.02 – 2000.09. (이전의 '위 기간 중' 표기 폐기)",
+  "legacy_pages": [
+    "cover-letter.html",
+    "momois.html"
+  ],
+  "_legacy_pages": "2026-12-12 은실장 지시('한 번에 반영'): 옛 자기소개서·모모는 페이지는 파일을 지우지 않고 noindex 이동 안내 페이지로 교체했다(원문은 git 기록). sitemap 에서 뺐다. 김연재_자기소개서_2026.pdf 는 파일을 그대로 두고 어디서도 링크하지 않는다 — 삭제는 은실장 확인 뒤에만."
 }
