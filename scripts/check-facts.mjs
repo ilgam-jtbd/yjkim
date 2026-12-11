@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 정본(.claude/facts.json)과 구직 문서 3종을 대조한다.
+// 정본(.claude/facts.json)과 사이트 문서를 대조한다.
 // 의존성 없음 — node scripts/check-facts.mjs
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -45,9 +45,21 @@ for (const { k, v } of F.claims) {
 }
 
 // 4) 비공개 항목이 새어 나갔는가 (자문처 익명 유지)
+//    예외: facts.advisory 의 회사(시놀 · 대웅제약)는 index·resume 의 자문 항목에서만 공개한다 (2026-12).
 for (const d of F.docs) {
-  if (/시놀|SINOR|대웅개발|케어허브/i.test(bodies[d])) {
+  const allowAdv = ['index.html', 'resume.html'].includes(d);
+  if (/SINOR|대웅개발|케어허브/i.test(bodies[d]) || (!allowAdv && /시놀/.test(bodies[d]))) {
     fail.push(`${d}: 비공개 대상(자문처·제휴사 실명)이 노출되었습니다`);
+  }
+  if (allowAdv) {
+    for (const { org } of F.advisory || []) {
+      // 자문처 이름 앞뒤 40자 안에 재직으로 읽히는 직함이 붙으면 실패
+      const re = new RegExp(`[^]{0,40}${org}[^]{0,40}`, 'g');
+      for (const m of bodies[d].match(re) || []) {
+        if (/부사장|CSO|출근|재직 중|현재|대표이사/.test(m.replace(/재직 아님/g, '')))
+          fail.push(`${d}: 자문처 "${org}" 가 재직·현직으로 읽힙니다 — 자문으로만 표기하십시오 (…${m.trim().slice(0, 60)}…)`);
+      }
+    }
   }
 }
 
@@ -57,9 +69,30 @@ for (const d of F.docs) {
   if (reds) fail.push(`${d}: 금지 색상 #D71921 사용 ${reds.length}회`);
 }
 
-// 6) PDF 링크가 실제 산출물명과 맞는가
-for (const [src, pdf] of Object.entries(F.pdfs).filter(([k]) => k.endsWith('.html'))) {
-  if (!docs[src].includes(pdf)) fail.push(`${src}: PDF 내려받기 링크가 "${pdf}" 를 가리키지 않습니다`);
+// 6) 내려받기 링크가 정본(downloads)의 Drive 공개 링크를 가리키는가
+//    로컬 PDF 는 인쇄 검증용으로만 남기고 사이트에서 걸지 않는다 (2026-12).
+{
+  const D = F.downloads || {};
+  for (const d of ['index.html', 'resume.html']) {
+    if (D.resume && !docs[d].includes(D.resume)) fail.push(`${d}: 이력서 내려받기가 정본 Drive 링크(downloads.resume)를 가리키지 않습니다`);
+    for (const [k, pdf] of Object.entries(F.pdfs).filter(([key]) => key.endsWith('.html'))) {
+      if (docs[d].includes(`href="${pdf}"`)) fail.push(`${d}: 로컬 PDF "${pdf}" 를 링크합니다 — downloads 의 Drive 링크로 바꾸십시오`);
+    }
+    if (/1YH9tDMu5cgvpHQH67Y6ulBz5V0I9A0W8|1hCIxCLurJ6MTHKv9lx79nwPS6j18Q9dV/.test(docs[d]))
+      fail.push(`${d}: 성적증명서 또는 Drive 폴더 링크 — 생년월일·학번이 보이는 문서라 걸지 않습니다`);
+  }
+}
+
+// 6a) 금지어 — 협업 검토 대상 회사·브랜드·인명, 비노출 브랜드, 구버전 수치, 구직 프레이밍
+{
+  const FT = F.forbidden_terms;
+  if (FT) for (const d of FT.files) {
+    const raw = docs[d];
+    for (const t of FT.terms) {
+      const n = raw.split(t).length - 1;
+      if (n) fail.push(`${d}: 금지어 "${t}" ${n}회`);
+    }
+  }
 }
 
 // 6b) 낡은 용어가 다시 들어왔는가
@@ -78,7 +111,7 @@ for (const d of F.docs) {
     ...(docs[d].match(/<meta[^>]+(?:description|og:title|og:description)[^>]*>/gi) || []),
     ...(docs[d].match(/<h1[\s\S]*?<\/h1>/gi) || []),
   ].join(' ');
-  if (/Founder|파운더/i.test(top)) warn.push(`${d}: 상단 포지셔닝에 Founder 프레이밍 — 구직 포지션은 ${F.person.target}`);
+  if (/Founder|파운더/i.test(top)) warn.push(`${d}: 상단 포지셔닝에 Founder 프레이밍 — 상단 포지셔닝은 ${F.person.target}`);
 }
 
 // 8) '직접' 과다 — 임원 채용에서 "내가 다 했다"로 읽힌다 (지시서 V3 §16)

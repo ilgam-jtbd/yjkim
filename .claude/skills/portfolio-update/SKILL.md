@@ -1,6 +1,6 @@
 ---
 name: portfolio-update
-description: 김연재 구직 문서 3종(포트폴리오 index.html · 이력서 resume.html · 자기소개서 cover-letter.html)을 고칠 때 항상 같은 절차로 진행한다. 경력·날짜·수치 변경, 사례(케이스) 추가·수정, 문구 수정, 디자인 변경, PDF 재생성, GitHub Pages 배포 요청에서 사용한다. "이력서 고쳐줘", "경력 추가", "날짜 수정", "사례 넣어줘", "배포해줘" 같은 요청이면 문서 종류를 명시하지 않아도 이 스킬을 연다. 정본(.claude/facts.json) 우선 원칙과 비공개 정보 차단이 예외 없이 적용된다.
+description: 김연재 사이트 문서 3종(포트폴리오 index.html · 이력서 resume.html · 자기소개서 cover-letter.html)을 고칠 때 항상 같은 절차로 진행한다. 경력·날짜·수치 변경, 사례(케이스) 추가·수정, 문구 수정, 디자인 변경, PDF 재생성, GitHub Pages 배포 요청에서 사용한다. "이력서 고쳐줘", "경력 추가", "날짜 수정", "사례 넣어줘", "배포해줘" 같은 요청이면 문서 종류를 명시하지 않아도 이 스킬을 연다. 정본(.claude/facts.json) 우선 원칙과 비공개 정보 차단이 예외 없이 적용된다.
 ---
 
 # 구직 문서 갱신
@@ -27,7 +27,7 @@ description: 김연재 구직 문서 3종(포트폴리오 index.html · 이력�
 | `resume.html` | 이력서 — A4 인쇄 최적화 | 경력 불릿, 지표 표, 특허 표 |
 | `cover-letter.html` | 자기소개서 — 서술 ~1,500자 | 해당 문단만 |
 
-케이스를 새로 넣으면 **번호(`.num`)를 전부 재배열**하고 섹션 헤드라인의 사례 개수도 함께 고칩니다. 사례 순서는 정본 `case_order`(웍스메이트 → 어바웃피싱 → 애즈유 → VELOR)를 따르고, 단기 이력(Sealo · 자문 등)은 사례에 넣지 않습니다.
+케이스를 새로 넣으면 **번호(`.num`)를 전부 재배열**하고 섹션 헤드라인의 사례 개수도 함께 고칩니다. 사례 순서는 정본 `case_order`(애즈유 → 웍스메이트 · VELOR → Smart Wisdom → 어바웃피싱)를 따르고, 각 사례 끝에 시니어 비즈니스 시사점 1줄을 둡니다. Sealo · 자문 · 모모는은 사례에 넣지 않습니다.
 
 ### 3. 대조 (필수)
 ```
@@ -52,7 +52,7 @@ PUPPETEER_PATH=<puppeteer 경로> node scripts/render.mjs
 ```
 node scripts/audit-hiring.mjs .claude/audit/<이름>-after.md --label after
 ```
-390px 총 높이 ≤ 10,200px(12화면) · index "직접" ≤ 10 · 이력서 PDF 2쪽 · 첫 3화면에 Sealo 없음 · 최상급·자랑성 표현 0. 수정 전에 `-before.md` 를 먼저 남겨 같은 잣대로 비교합니다.
+390px 총 높이 ≤ 정본 `limits.mobile_height_max_px`(2026-12 기준 11,600px) · index "직접" ≤ 10 · 이력서 PDF 2쪽 · 첫 3화면에 Sealo 없음 · 최상급·자랑성 표현 0. 수정 전에 `-before.md` 를 먼저 남겨 같은 잣대로 비교합니다.
 
 ### 5. 배포
 ```
@@ -70,7 +70,7 @@ PR 생성 → 머지 → Actions `Deploy static content to Pages` 성공 확인.
 ## 자주 틀리는 것
 
 - **케이스 번호** — 새 사례를 중간에 넣고 뒤 번호를 안 고침
-- **PDF** — HTML만 고치고 PDF를 다시 안 만듦 (사이트에서 내려받는 파일이 옛날 것이 됨)
+- **PDF** — 사이트 다운로드는 `downloads` 의 Drive 링크입니다. 이력서 내용을 바꾸면 Drive 의 이력서 PDF 도 은실장이 같이 교체해야 하므로 보고에 적습니다. 로컬 PDF 는 2쪽 검증용으로 계속 재생성합니다
 - **모바일 표** — 열이 많은 표는 600px 이하에서 카드 스택으로 바꿔야 함
 - **이미지 잘림** — `.plate img` 는 `height:auto`. `aspect-ratio` + `object-fit:cover` 를 다시 넣지 않습니다.
 - **상호 이동 누락** — 새 페이지에 `.doctabs`/`.docnav` 를 안 넣거나, 기존 문서의 `.docnav` 에 새 페이지를 안 넣음

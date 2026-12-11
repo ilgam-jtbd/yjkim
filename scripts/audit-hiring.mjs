@@ -95,7 +95,7 @@ H('12–15. index 390px — 섹션별 · 사례별 높이, 사례 순서');
   const { p } = await open('index.html', 390);
   const secs = await p.evaluate(() => [...document.querySelectorAll('header[id], section[id], footer')].map((s) => ({ id: s.id || s.tagName.toLowerCase(), h: Math.round(s.getBoundingClientRect().height) })));
   const total = await p.evaluate(() => document.documentElement.scrollHeight);
-  md.push(`총 높이 **${total.toLocaleString()}px = ${(total / SCREEN).toFixed(1)}화면** (목표 ≤ 10,200px / 12화면)\n`);
+  md.push(`총 높이 **${total.toLocaleString()}px = ${(total / SCREEN).toFixed(1)}화면** (목표 ≤ ${(F.limits?.mobile_height_max_px ?? 10200).toLocaleString()}px)\n`);
   md.push('| 섹션 | 높이 | 화면 |'); md.push('|---|---|---|');
   for (const s of secs) md.push(`| ${s.id} | ${s.h.toLocaleString()} | ${(s.h / SCREEN).toFixed(2)} |`);
   const cases = await p.evaluate(() => [...document.querySelectorAll('.case')].map((c) => ({ n: c.querySelector('.num')?.textContent.trim(), t: c.querySelector('h3')?.textContent.trim().slice(0, 40), h: Math.round(c.getBoundingClientRect().height), imgs: c.querySelectorAll('img').length })));

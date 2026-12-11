@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>김연재 — CSO · CBO 포트폴리오 · 사업전략 · 신규사업개발</title>
-<meta name="description" content="김연재(YJ Kim) CSO·CBO 포트폴리오. 수요와 공급이 따로 노는 시장에 거래가 일어나게 만드는 사업을 해왔습니다. 누적 매칭 13만 건 · 거래액 250억 · 지분매각 Exit · 투자유치 100억+ · 등록 특허 6건.">
-<meta name="keywords" content="김연재, YJ Kim, CSO, CBO, 최고전략책임자, 사업개발, 신규사업, 그로스, IR, 투자유치, 양면시장, 매칭, 플랫폼 전략, 임원 채용, AI 비서 모모는, momois">
+<title>김연재 YJ Kim — 시니어 비즈니스 · 커머스 · 매칭 사업개발</title>
+<meta name="description" content="김연재(YJ Kim) — 양면 시장을 설계하고 손익과 Exit까지 책임진 사업 리더. 시니어 커머스와 전문인력 매칭 비즈니스를 만듭니다. 시니어 D2C 회원 +827% · 누적 매칭 13만 건 · 거래액 250억 · 지분매각 Exit.">
+<meta name="keywords" content="김연재, YJ Kim, 시니어 비즈니스, 시니어 커머스, 시니어 D2C, 전문인력 매칭, 양면시장, 사업개발, 신규사업, 파트너십, 큐레이션 커머스, 체류 트래픽 수익화">
 <meta name="author" content="김연재 YJ Kim">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://ilgam-jtbd.github.io/yjkim/">
@@ -14,8 +14,8 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="김연재 YJ Kim 포트폴리오">
 <meta property="og:url" content="https://ilgam-jtbd.github.io/yjkim/">
-<meta property="og:title" content="김연재 — CSO · CBO 포트폴리오 · 사업전략 · 신규사업개발">
-<meta property="og:description" content="매칭 13만 건 · 거래액 250억 · 지분매각 Exit · 투자유치 100억+ · 등록 특허 6건. 거래가 안 되는 시장에 거래가 일어나게 만드는 사업을 해왔습니다.">
+<meta property="og:title" content="김연재 YJ Kim — 시니어 비즈니스 · 커머스 · 매칭 사업개발">
+<meta property="og:description" content="양면 시장을 설계하고 손익과 Exit까지 책임진 사업 리더. 시니어 D2C 회원 +827% · 누적 매칭 13만 건 · 거래액 250억 · 지분매각 Exit.">
 <meta property="og:image" content="https://ilgam-jtbd.github.io/yjkim/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -37,7 +37,7 @@
   --serif:'Noto Serif KR','Nanum Myeongjo',Georgia,serif;--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 html{scroll-behavior:smooth}
-section[id],header[id]{scroll-margin-top:76px}
+section[id],header[id],article[id]{scroll-margin-top:76px}
 body{font-family:'Pretendard','Noto Sans KR',-apple-system,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
 a{color:var(--primary);text-decoration:none}
 img{max-width:100%;display:block}
@@ -65,6 +65,7 @@ nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-f
 .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
 h1{font-family:var(--serif);font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.25;letter-spacing:-.02em;font-weight:900;margin-bottom:1rem}
 h1 em{font-style:normal;color:var(--primary)}
+.hero-sub{font-size:clamp(1.05rem,2vw,1.25rem);font-weight:700;color:var(--ink-2);margin-top:-.2rem}
 .manifesto{font-family:var(--serif);font-weight:700;font-size:clamp(1.05rem,2.1vw,1.35rem);line-height:1.6;color:var(--ink);max-width:760px;margin:1.1rem 0 0;padding-left:1rem;border-left:3px solid var(--accent);letter-spacing:-.01em}
 .hero-name{margin-top:1.4rem;font-size:.95rem;color:var(--ink-3);display:flex;align-items:center;gap:.9rem}
 .hero-ph{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--line);flex:none}
@@ -141,6 +142,23 @@ h2 em{font-style:normal;color:var(--primary)}
 .move-l{font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--primary);margin-bottom:.4rem}
 .move p{font-size:.93rem;color:var(--ink-2);line-height:1.66}
 .case-foot{padding:0 1.8rem 1.5rem;font-size:.86rem;color:var(--ink-3)}
+.pair{display:grid;grid-template-columns:1fr 1.5fr;gap:0;margin:0 1.8rem 1.5rem;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pair-c{padding:.85rem 1.05rem;background:#fff}
+.pair-c.pilot{background:var(--soft);border-left:3px solid var(--primary)}
+.pair-l{font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.08em;color:var(--ink-3);margin-bottom:.3rem}
+.pair-c.pilot .pair-l{color:var(--primary)}
+.pair-l a{font-weight:700}
+.pair p{font-size:.9rem;color:var(--ink-2);line-height:1.6}
+.pair p a{font-weight:700}
+.case-h + .pair{margin-top:1.3rem}
+.adv{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.adv .case{display:flex;flex-direction:column}
+.adv .case-h{padding-bottom:1rem}
+.adv .pair{grid-template-columns:1fr;margin-top:auto}
+.adv .pair-c.pilot{border-left:none;border-top:3px solid var(--primary)}
+.plan-ev{display:block;margin-top:.55rem;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3)}
+.plan-ev a{font-weight:700}
+.plan-cta{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.3rem}
 .case-foot a{font-weight:700}
 
 /* HOW / PLAN */
@@ -215,7 +233,8 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
   .trust{margin-top:.9rem;gap:.4rem}
   .trust a{min-height:36px;padding:.3rem .7rem;font-size:.8rem}
   .hero-cta{margin-top:1.2rem}
-  .manifesto{margin-top:.9rem;font-size:1.02rem}
+  .hero-sub{font-size:clamp(1.05rem,2vw,1.25rem);font-weight:700;color:var(--ink-2);margin-top:-.2rem}
+.manifesto{margin-top:.9rem;font-size:1.02rem}
   .hero-name{margin-top:1rem;font-size:.9rem}
   .press{gap:.6rem}
   .pi{padding:.8rem .95rem}
@@ -236,6 +255,11 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
   .hero{padding:2.2rem 0 1.8rem}
   .case-h,.moves{padding-left:1.15rem;padding-right:1.15rem}
   .case-foot{padding-left:1.15rem;padding-right:1.15rem}
+  .pair{margin:0 1.15rem 1.1rem;grid-template-columns:1fr}
+  .pair-c{padding:.65rem .85rem}
+  .pair-c.pilot{border-left:none;border-top:3px solid var(--primary)}
+  .pair p{font-size:.86rem}
+  .adv{grid-template-columns:1fr;gap:.7rem}
   .shots{padding:1rem 1.15rem 1.15rem}
   .plates{gap:.6rem}
   .plate figcaption{font-size:.74rem;padding:.5rem .6rem}
@@ -270,19 +294,19 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
     "image":"https://ilgam-jtbd.github.io/yjkim/images/profile.jpg",
     "name":"김연재",
     "alternateName":"YJ Kim",
-    "jobTitle":"CSO · CBO (사업전략 · 신규사업개발 · BD · Growth)",
+    "jobTitle":"시니어 비즈니스 · 커머스 · 매칭 사업개발",
     "url":"https://ilgam-jtbd.github.io/yjkim/",
     "image":"https://ilgam-jtbd.github.io/yjkim/og-image.png",
     "email":"mailto:ilgam.jtbd@gmail.com",
     "address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"},
-    "description":"수요와 공급이 따로 노는 시장에 거래가 일어나게 만드는 사업을 해왔습니다. 누적 매칭 13만 건 · 거래액 250억 · 지분매각 Exit · 투자유치 100억+ · 등록 특허 6건.",
-    "knowsAbout":["사업전략","신규사업개발","양면시장 매칭","데이터 그로스","IR·투자유치","시니어 전문지식 매칭","D2C 커머스","O2O"],
+    "description":"양면 시장을 설계하고 손익과 Exit까지 책임진 사업 리더. 시니어 커머스와 전문인력 매칭 비즈니스를 만듭니다. 시니어 D2C 회원 +827% · 누적 매칭 13만 건 · 거래액 250억 · 지분매각 Exit.",
+    "knowsAbout":["시니어 비즈니스","시니어 커머스","D2C 커머스","시니어 전문인력 매칭","시니어 레지던스 자문","양면시장 설계","체류 트래픽 수익화","파트너십","신규사업개발"],
     "knowsLanguage":["한국어","English","Bahasa Indonesia"],
     "alumniOf":[{"@type":"CollegeOrUniversity","name":"Helsinki School of Economics (Executive MBA)"},{"@type":"CollegeOrUniversity","name":"University of Indonesia"}],
     "award":["Red Herring Global 100 (2012)","Microsoft 파트너 금상 (2004)","등록 특허 6건 (10-2947624 외)"],
     "sameAs":["https://www.linkedin.com/in/wisdomkim","https://velor.kr"]
   },
-  "dateModified":"2026-10-13"
+  "dateModified":"2026-12-12"
 }
 </script>
 </head>
@@ -293,14 +317,15 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
     <a href="#top" class="brand">김연재 <span>YJ Kim</span></a>
     <ul class="nav-links">
       <li><a href="#cases">사례</a></li>
-      <li><a href="#plan">첫 90일</a></li>
+      <li><a href="#advisory">자문</a></li>
+      <li><a href="#plan">90일 가설</a></li>
       <li><a href="#career">약력</a></li>
       <li><a href="resume.html">이력서</a></li>
-      <li><a href="cover-letter.html">자기소개서</a></li>
+      <li><a href="#docs">자료</a></li>
     </ul>
     <div class="nav-cta">
-      <a href="김연재_이력서_2026.pdf" class="btn btn-o" download>이력서 PDF</a>
-      <a href="#contact" class="btn btn-p">채용 문의</a>
+      <a href="https://drive.google.com/file/d/19ypa-ASIeD5kxV_J2--2vubUOybLctIL/view" class="btn btn-o" target="_blank" rel="noopener">이력서 PDF</a>
+      <a href="#contact" class="btn btn-p">협업 · 사업개발 문의</a>
     </div>
   </div>
 </nav>
@@ -308,16 +333,17 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
 <!-- HERO -->
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="eyebrow"><i></i> CSO · CBO / 사업전략 · 신규사업 · BD · Growth</div>
-    <h1>수요와 공급이 따로 노는 시장에<br><em>거래가 일어나게 만드는 사업</em>을 해왔습니다.</h1>
+    <div class="eyebrow"><i></i> 시니어 비즈니스 · 커머스 · 매칭 사업개발</div>
+    <h1>양면 시장을 설계하고<br><em>손익과 Exit까지</em> 책임진 사업 리더.</h1>
+    <p class="hero-sub">시니어 커머스와 전문인력 매칭 비즈니스를 만듭니다.</p>
     <p class="manifesto">거래가 안 되는 시장에도 수요와 공급은 있습니다. 없는 것은 믿을 근거입니다. 저는 그 근거를 구조로 만듭니다.</p>
-    <p class="hero-name"><img class="hero-ph" src="images/profile.jpg" alt="김연재 프로필 사진" width="64" height="64"><span><b>김연재 YJ Kim</b> · 이커머스 마켓플레이스 · 건설 인력 O2O · 시니어 D2C · 레저 슈퍼앱에서 사업전략과 신규사업을 총괄해 왔습니다.</span></p>
+    <p class="hero-name"><img class="hero-ph" src="images/profile.jpg" alt="김연재 프로필 사진" width="64" height="64"><span><b>김연재 YJ Kim</b> · 시니어 D2C 커머스 · 건설 인력 매칭 · 인도네시아 이커머스 · 레저 플랫폼에서 사업과 손익을 총괄했고, 시니어 커뮤니티·레지던스 사업을 자문했습니다.</span></p>
 
     <div class="kpis">
-      <div class="kpi"><b>13만 건</b><span>누적 매칭<br>건설 인력 O2O · 경영총괄</span></div>
-      <div class="kpi"><b>250억</b><span>플랫폼 거래액<br>지분매각 Exit</span></div>
-      <div class="kpi"><b>100억+</b><span>누적 투자유치<br>한국투자파트너스 리드 외</span></div>
-      <div class="kpi"><b>+827%</b><span>시니어 D2C 회원 성장<br>제약 계열 건기식 자사몰</span></div>
+      <div class="kpi"><b>+827%</b><span>시니어 D2C 회원<br>매출 +187% · 월 매출 3배</span></div>
+      <div class="kpi"><b>13만 건</b><span>누적 매칭<br>거래액 250억 · 지분매각 Exit</span></div>
+      <div class="kpi"><b>11억 → 207억</b><span>커머스 연 매출<br>인도네시아 · 5개국 현지화</span></div>
+      <div class="kpi"><b>4.3만 → 11만</b><span>MAU<br>체류 트래픽 수익화</span></div>
     </div>
 
     <div class="trust">
@@ -329,9 +355,9 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
     </div>
 
     <div class="hero-cta">
-      <a href="#contact" class="btn btn-p">채용 문의</a>
-      <a href="김연재_이력서_2026.pdf" class="btn btn-o" download>이력서 PDF (2쪽)</a>
-      <a href="김연재_자기소개서_2026.pdf" class="btn btn-o" download>자기소개서 PDF</a>
+      <a href="#contact" class="btn btn-p">협업 · 사업개발 문의</a>
+      <a href="https://drive.google.com/file/d/19ypa-ASIeD5kxV_J2--2vubUOybLctIL/view" class="btn btn-o" target="_blank" rel="noopener">이력서 PDF (2쪽)</a>
+      <a href="https://drive.google.com/file/d/1uwp3MtjCbuPR-3ELRzBrX1ODXNszrivN/view" class="btn btn-o" target="_blank" rel="noopener">시니어 비즈니스 포트폴리오 PDF (5쪽)</a>
     </div>
   </div>
 </header>
@@ -340,32 +366,32 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
 <section id="solve">
   <div class="wrap">
     <div class="slabel">What I Solve</div>
-    <h2>회사에서 저에게 맡기면 되는 일, <em>네 가지</em>입니다.</h2>
-    <p class="ssub">회사 이름이 아니라 반복해서 풀어온 문제로 정리했습니다.</p>
+    <h2>시니어 비즈니스에서 <em>풀어 온 문제</em> 네 가지.</h2>
+    <p class="ssub">회사 이름이 아니라 반복해서 풀어 온 문제로 정리했습니다.</p>
     <div class="solve">
       <div class="sc">
         <div class="sc-n">01</div>
-        <h3>양면 시장을 붙이는 일</h3>
-        <p>수요와 공급 중 어느 쪽을 먼저 채울지 정하고, 한쪽이 다른 쪽을 부르는 구조를 설계합니다.</p>
-        <div class="ev">근거 · <b>세 번</b> — 이커머스 마켓플레이스 · 건설 인력 O2O <b>13만 건 · 250억</b> · 시니어 전문지식</div>
+        <h3>시니어 커머스 · 전환 설계</h3>
+        <p>중장년 고객이 실제로 사는 상품을 큐레이션(MD)하고, 가입·구매 동선을 줄이고, 재고·물류(SCM)까지 함께 운영합니다.</p>
+        <div class="ev">근거 · 시니어 D2C <b>회원 +827% · 매출 +187%</b></div>
       </div>
       <div class="sc">
         <div class="sc-n">02</div>
-        <h3>0→1 신규사업을 굴러가게 만드는 일</h3>
-        <p>기획서에서 멈추지 않고 돌아가는 서비스까지 갑니다. 가설은 실사용 데이터로 확인합니다.</p>
-        <div class="ev">근거 · <b>세 번</b> — 인도네시아 이커머스 마켓플레이스 · 건설 인력 O2O · 시니어 매칭 서비스 검증(velor.kr)</div>
+        <h3>공급자 신뢰 기반 매칭 구조</h3>
+        <p>공급자 신뢰를 제도로 먼저 세워 거래가 쌓이는 양면 시장을 설계합니다. 수요를 모으는 일은 그다음입니다.</p>
+        <div class="ev">근거 · 건설 인력 매칭 <b>거래액 250억</b> · VELOR <b>실거래 3건</b>(초기 검증 단계)</div>
       </div>
       <div class="sc">
         <div class="sc-n">03</div>
-        <h3>측정 체계부터 세우고 숫자를 올리는 일</h3>
-        <p>대시보드가 없으면 대시보드부터. 팀이 같은 숫자를 보게 한 뒤 광고와 퍼널을 개선합니다.</p>
-        <div class="ev">근거 · <b>두 번</b> — 레저 슈퍼앱 <b>Meta ROAS 643%</b> · 시니어 D2C <b>회원 +827%</b></div>
+        <h3>체류 트래픽의 수익화 전환</h3>
+        <p>커뮤니티·콘텐츠에 머무는 트래픽을 실제 구매와 B2B 거래로 잇는 측정 체계와 퍼널을 만듭니다.</p>
+        <div class="ev">근거 · <b>MAU 4.3만 → 11만</b> (Meta ROAS 643%)</div>
       </div>
       <div class="sc">
         <div class="sc-n">04</div>
-        <h3>돈과 파트너를 데려오는 일</h3>
-        <p>기관 IR 문서와 미팅을 리드하고, 공공·대기업 파트너십을 사업 수요로 바꿉니다.</p>
-        <div class="ev">근거 · 누적 <b>투자유치 100억+</b> · 한국투자파트너스 리드 · 기술보증 <b>18억</b> 확보</div>
+        <h3>대기업 · 유통 · 기관 파트너십 구축</h3>
+        <p>공공·대기업·유통 파트너십과 B2B·커머스 제휴 파이프라인을 만들고, 그룹 승인과 투자 협상까지 끌고 갑니다.</p>
+        <div class="ev">근거 · 국영기업 유통 채널 확보 · 누적 투자유치 <b>100억+</b></div>
       </div>
     </div>
   </div>
@@ -375,145 +401,179 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
 <section id="cases" class="band">
   <div class="wrap">
     <div class="slabel">Cases</div>
-    <h2>숫자로 보는 <em>네 개의 사례</em>.</h2>
-    <p class="ssub">각 사례는 <b>문제 → 결정 → 결과</b> 순서입니다.</p>
+    <h2>시니어 비즈니스로 이어지는 <em>네 개의 사례</em>.</h2>
+    <p class="ssub">각 사례는 <b>문제 → 결정 → 결과</b> 순서이고, 끝에 <b>확인 가능한 근거</b>와 <b>90일 파일럿 적용 포인트</b>를 한 쌍으로 붙였습니다.</p>
 
     <div class="cases">
 
-      <!-- 01 · 웍스메이트 -->
-      <article class="case">
+      <!-- 01 · 애즈유 -->
+      <article class="case" id="case-commerce">
         <div class="case-h">
           <div class="case-eyebrow">
             <span class="num">01</span>
-            <span class="tagp exit">지분매각 Exit</span>
-            <span class="tagp">건설 인력 O2O · 부사장 / 경영총괄 · 2020.08 – 2022.12</span>
+            <span class="tagp">시니어 D2C 건기식 · 부문대표 / 부사장 · 2023.05 – 2025.09</span>
           </div>
-          <h3>웍스메이트 — 거래가 구조화되지 않은 시장을 <em>거래액 250억</em>의 사업으로.</h3>
+          <h3>애즈유 — 중장년 고객의 자사몰을 다시 짜 <em>회원 +827%</em>.</h3>
           <p class="case-lede">
-            시장은 있었지만 거래가 전화와 인맥으로 흩어져 있었습니다. 전략본부를 신설해 조직을 키우고,
-            공급자가 남을 이유를 구조로 만들어 하루 단위 노동을 거래가 쌓이는 사업으로 바꿨습니다.
+            제품은 있는데 자사몰이 팔리지 않았습니다. 중장년 고객이 실제로 쓰는 화면과 상품 구성으로 다시 설계하고,
+            재고·물류를 자동화하고, B2B와 B2C 영업을 함께 돌렸습니다.
+          </p>
+          <p class="scope"><b>책임 범위</b> · 부문 경영 총괄 (자사몰 · MD · SCM · B2B 영업)</p>
+          <div class="chips">
+            <span class="chip"><b>+827%</b> 회원 수</span>
+            <span class="chip"><b>+187%</b> 매출</span>
+            <span class="chip"><b>3배</b> 월 매출</span>
+            <span class="chip">B2B · B2C 병행</span>
+          </div>
+        </div>
+        <div class="moves">
+          <div class="move"><div class="move-l">문제</div><p>중장년 고객에게 화면이 불친절하고 선택지가 많았습니다. 재고와 물류는 수작업이었습니다.</p></div>
+          <div class="move"><div class="move-l">결정</div><p>광고보다 <b>자사몰 리뉴얼</b>을 먼저 했습니다. 가입·구매 동선을 줄이고, 다시 살 이유가 되는 제품 라인을 세우고, 주문·재고·출고를 자동화했습니다.</p></div>
+          <div class="move"><div class="move-l">결과</div><p>회원 +827% · 매출 +187%. B2B·B2C 영업을 함께 돌려 월 매출을 3배로 올렸습니다. <a href="https://megaeconomy.co.kr/news/newsview.php?ncode=1065598837841438" target="_blank" rel="noopener">언론 보도 ↗</a></p></div>
+        </div>
+        <div class="pair">
+          <div class="pair-c"><div class="pair-l">확인 가능한 근거</div><p><a href="https://megaeconomy.co.kr/news/newsview.php?ncode=1065598837841438" target="_blank" rel="noopener">메가경제 보도 2025.04 ↗</a> · <a href="https://drive.google.com/file/d/19ypa-ASIeD5kxV_J2--2vubUOybLctIL/view" target="_blank" rel="noopener">이력서 PDF ↗</a></p></div>
+          <div class="pair-c pilot"><div class="pair-l">파일럿 적용 포인트 · <a href="#plan">30–60일 ①</a></div><p>중장년 고객은 선택지를 줄여 주는 큐레이션과 짧은 동선에서 삽니다. 10~20개 상품의 큐레이션 커머스로 4주 판매를 검증하고, CS·반품 데이터로 구성을 다시 짭니다.</p></div>
+        </div>
+      </article>
+
+      <!-- 02 · 웍스메이트 & VELOR -->
+      <article class="case" id="case-matching">
+        <div class="case-h">
+          <div class="case-eyebrow">
+            <span class="num">02</span>
+            <span class="tagp exit">지분매각 Exit</span>
+            <span class="tagp live">VELOR 서비스 운영 중</span>
+            <span class="tagp">건설 인력 매칭 · 부사장 / 경영총괄 · 2020.08 – 2022.12</span>
+          </div>
+          <h3>웍스메이트 · VELOR — 공급자 신뢰부터 세워 <em>거래액 250억</em>, 같은 순서를 시니어 전문가 매칭으로.</h3>
+          <p class="case-lede">
+            건설 인력 시장은 수요가 아니라 공급자의 불신 때문에 거래가 쌓이지 않았습니다. 임금 리스크를 제도로 없애 거래액 250억과 Exit을 만들었고,
+            그 순서를 시니어 전문가 매칭 서비스 VELOR에 옮겨 검증하고 있습니다.
           </p>
           <p class="scope"><b>책임 범위</b> · 조직 3 → 50명 · 전략본부 신설·총괄</p>
           <div class="chips">
             <span class="chip"><b>13만 건</b> 누적 매칭</span>
             <span class="chip"><b>250억</b> 거래액</span>
             <span class="chip"><b>60억</b> 투자유치</span>
+            <span class="chip">VELOR <b>실거래 3건</b> · 초기 검증 단계</span>
           </div>
         </div>
         <div class="shots">
-          <div class="shots-cap">성장 지표 — 2년 5개월</div>
-          <div class="bars">
-            <div class="bar-row"><span class="bar-lb">누적 매칭</span><span class="bar-tr"><span class="bar-fl" style="width:100%"></span></span><span class="bar-vl">13만 건</span></div>
-            <div class="bar-row"><span class="bar-lb">거래액</span><span class="bar-tr"><span class="bar-fl" style="width:92%"></span></span><span class="bar-vl">250억</span></div>
-            <div class="bar-row"><span class="bar-lb">투자유치</span><span class="bar-tr"><span class="bar-fl acc" style="width:60%"></span></span><span class="bar-vl">60억</span></div>
+          <div class="shots-cap">VELOR 실제 화면 — 공고 피드 · 수익 구조 (velor.kr, 캡처 시점)</div>
+          <div class="plates">
+            <figure class="plate">
+              <img src="images/velor-tenders.jpg" loading="lazy" alt="공고 피드 — 위촉직·평가위원·자문 공고를 한곳에 모아 매일 자동 갱신">
+              <figcaption><b>공고 피드</b> · 공공 위촉·평가·자문 공고를 매일 자동 수집 — 공고 수는 시장의 크기이지 성과가 아닙니다</figcaption>
+            </figure>
+            <figure class="plate">
+              <img src="images/velor-bm.jpg" loading="lazy" alt="수익 구조 4단계 — 자문 → 현장 → 채용 → 한국 진출">
+              <figcaption><b>수익 구조</b> · 자문 → 현장 → 채용 → 한국 진출 — 거래를 단계로 잇는 설계</figcaption>
+            </figure>
           </div>
         </div>
         <div class="moves four">
           <div class="move"><div class="move-l">문제</div><p>공급자가 임금을 떼일 위험을 안고 일했습니다. 신뢰가 없으니 공급이 플랫폼에 남지 않았습니다.</p></div>
-          <div class="move"><div class="move-l">결정</div><p>수요 확보보다 <b>공급자 신뢰</b>를 먼저 풀기로 했습니다. 임금 리스크를 제도로 없애는 쪽에 자원을 걸었습니다.</p></div>
-          <div class="move"><div class="move-l">실행</div><p>노임채권 시스템을 도입해 임금 미지급 리스크를 제거하고, 대안신용평가 기반 금융을 붙여 근로자가 머물 이유를 만들었습니다.</p></div>
-          <div class="move"><div class="move-l">결과</div><p>매칭 13만 건 · 거래액 250억. 한국투자파트너스 리드로 60억을 유치했고, 보유 지분을 매각해 Exit했습니다.</p></div>
+          <div class="move"><div class="move-l">결정</div><p>수요 확보보다 <b>공급자 신뢰</b>를 먼저 풀었습니다. 노임채권으로 임금 미지급 리스크를 없애고, 대안신용평가 기반 금융을 붙였습니다.</p></div>
+          <div class="move"><div class="move-l">결과</div><p>누적 매칭 13만 건 · 거래액 250억. 한국투자파트너스 리드로 60억을 유치했고, 보유 지분을 매각해 Exit했습니다.</p></div>
+          <div class="move"><div class="move-l">확장 · VELOR</div><p>공공 위촉·평가·자문 공고를 수요로 먼저 띄우고 전문가가 등록하게 설계했습니다. 현재 <b>실거래 3건</b>, 초기 검증 단계입니다.</p></div>
         </div>
+        <div class="pair">
+          <div class="pair-c"><div class="pair-l">확인 가능한 근거</div><p><a href="https://news.mt.co.kr/mtview.php?no=2021122217123512910" target="_blank" rel="noopener">머니투데이 보도 2021.12 ↗</a> · <a href="https://velor.kr" target="_blank" rel="noopener">velor.kr 라이브 서비스 ↗</a></p></div>
+          <div class="pair-c pilot"><div class="pair-l">파일럿 적용 포인트 · <a href="#plan">30–60일 ②</a></div><p>시니어 전문인력 시장도 막힌 곳은 공급자 신뢰입니다. VELOR의 수요 수집·전문가 온보딩 구조를 그대로 붙여, 커뮤니티·메신저 트래픽에서 자문·강의·평가 B2B 매칭의 첫 거래 전환을 검증합니다.</p></div>
+        </div>
+        <p class="case-foot"><a href="case-velor-ai.html">VELOR 화면 · AI 교육 · 도구 상세 보기 →</a></p>
       </article>
 
-      <!-- 02 · 어바웃피싱 -->
-      <article class="case">
-        <div class="case-h">
-          <div class="case-eyebrow">
-            <span class="num">02</span>
-            <span class="tagp">레저 슈퍼앱 · 부사장 / 경영총괄 · 2025.10 – 2026.06</span>
-          </div>
-          <h3>어바웃피싱 — 측정 체계를 복구하고 <em>ROAS 643%</em>.</h3>
-          <p class="case-lede">
-            예약·커머스·중고장터·커뮤니티가 한 앱에 있는데 전환 데이터를 믿을 수 없었습니다.
-            측정을 복구해 팀이 같은 숫자를 보게 만든 뒤 광고와 퍼널을 개선했고, AI 신뢰·추천 알고리즘으로 특허를 등록했습니다.
-          </p>
-          <p class="scope"><b>책임 범위</b> · 전략 · 마케팅 · 데이터 · BD 총괄</p>
-          <div class="chips">
-            <span class="chip"><b>643%</b> Meta ROAS</span>
-            <span class="chip"><b>769원</b> Google CPA</span>
-            <span class="chip"><b>4.3만 → 11만</b> MAU</span>
-            <span class="chip"><b>5건</b> 특허 등록</span>
-          </div>
-        </div>
-        <div class="moves">
-          <div class="move"><div class="move-l">문제</div><p>광고비는 쓰는데 무엇이 전환을 만드는지 알 수 없었습니다. 태깅이 깨져 채널별 성과 비교가 불가능했습니다.</p></div>
-          <div class="move"><div class="move-l">결정</div><p>캠페인을 더 돌리기 전에 <b>측정 체계 복구</b>를 먼저 하기로 했습니다. GA4 · GTM · 서버사이드 트래킹으로 전환을 다시 잡고, 보고를 자동화해 팀이 매일 같은 숫자를 보게 했습니다.</p></div>
-          <div class="move"><div class="move-l">결과</div><p>Meta ROAS 643% · Google CPA 769원 · MAU 4.3만 → 11만 · 거래금액 목표 대비 300% 달성. 병행해 기술보증 18억을 확보하고 Pre-A IR을 진행했습니다.</p></div>
-        </div>
-      </article>
-
-      <!-- 03 · 애즈유 -->
-      <article class="case">
+      <!-- 03 · Smart Wisdom -->
+      <article class="case" id="case-scale">
         <div class="case-h">
           <div class="case-eyebrow">
             <span class="num">03</span>
-            <span class="tagp">환인제약 계열 건기식 · 부문대표 / 부사장 · 2023.05 – 2025.09</span>
+            <span class="tagp">인도네시아 이커머스 마켓플레이스 · 총괄 이사 · 2011.08 – 2018.07</span>
           </div>
-          <h3>애즈유 — 시니어 D2C 자사몰 회원을 <em>+827%</em>로.</h3>
+          <h3>Smart Wisdom — 결제·물류가 갖춰지지 않은 시장에서 <em>연 매출 11억 → 207억</em>.</h3>
           <p class="case-lede">
-            제품은 있는데 자사몰이 팔리지 않았습니다. 중장년 고객이 실제로 쓰는 화면으로 다시 설계하고,
-            신제품 포트폴리오와 SCM 자동화를 함께 손봤습니다.
+            한국의 커머스 방식을 그대로 옮길 수 없는 시장이었습니다. 5개국에 맞춰 상품·정산·배송을 현지화하고,
+            국영기업 유통 채널을 확보해 커머스를 키웠습니다.
           </p>
-          <p class="scope"><b>책임 범위</b> · 부문 경영 총괄</p>
           <div class="chips">
-            <span class="chip"><b>+827%</b> 회원 수</span>
-            <span class="chip"><b>+187%</b> 매출</span>
-            <span class="chip"><b>3배</b> 월 매출</span>
-            <span class="chip">SCM 자동화</span>
+            <span class="chip"><b>11억 → 207억</b> 연 매출</span>
+            <span class="chip"><b>5개국</b> 현지화</span>
+            <span class="chip">국영기업 채널 확보</span>
+            <span class="chip">Red Herring Global 100</span>
           </div>
         </div>
-        <div class="moves">
-          <div class="move"><div class="move-l">문제</div><p>중장년 고객에게 화면이 불친절했고, 재고와 물류가 수작업이었습니다.</p></div>
-          <div class="move"><div class="move-l">결정</div><p>광고보다 <b>자사몰 리뉴얼</b>에 먼저 투자했습니다. 가입·구매 동선을 단순화하고, 신제품 라인으로 재구매를 만들고, SCM을 자동화했습니다.</p></div>
-          <div class="move"><div class="move-l">결과</div><p>1년간 회원 +827% · 매출 +187%. B2B·B2C 영업을 함께 돌려 월 매출을 3배로 올렸습니다. <a href="https://megaeconomy.co.kr/news/newsview.php?ncode=1065598837841438" target="_blank" rel="noopener">언론 보도 ↗</a></p></div>
+        <div class="pair">
+          <div class="pair-c"><div class="pair-l">확인 가능한 근거</div><p>Red Herring Global 100 선정(2012) · <a href="https://drive.google.com/file/d/19ypa-ASIeD5kxV_J2--2vubUOybLctIL/view" target="_blank" rel="noopener">이력서 PDF ↗</a></p></div>
+          <div class="pair-c pilot"><div class="pair-l">파일럿 적용 포인트 · <a href="#plan">60–90일</a></div><p>디지털 결제·배송이 익숙하지 않은 고객층도 상품·정산·배송을 고객 기준으로 맞추면 커머스가 커집니다. 검증된 상품을 복지·유통·오프라인 채널로 넓힐 때 이 방식으로 확장합니다.</p></div>
         </div>
       </article>
 
-      <!-- 04 · VELOR -->
-      <article class="case">
+      <!-- 04 · 어바웃피싱 -->
+      <article class="case" id="case-traffic">
         <div class="case-h">
           <div class="case-eyebrow">
             <span class="num">04</span>
-            <span class="tagp live">서비스로 검증</span>
-            <span class="tagp">시니어 전문지식 매칭 · 2026</span>
+            <span class="tagp">레저 플랫폼 · 부사장 / 경영총괄 · 2025.10 – 2026.06</span>
           </div>
-          <h3>VELOR — 새로운 시장을 <em>서비스로 검증</em>하다.</h3>
+          <h3>어바웃피싱 — 체류 트래픽을 거래로 잇는 퍼널로 <em>MAU 4.3만 → 11만</em>.</h3>
           <p class="case-lede">
-            2차 베이비부머의 은퇴가 시작됐지만 그 경력을 거래로 바꾸는 시장은 형성 초기입니다.
-            기획서 대신 서비스를 구현해 사업 가설을 검증했습니다.
+            예약·커머스·중고장터·커뮤니티가 한 앱에 있었지만 무엇이 수익으로 이어지는지 측정되지 않았습니다.
+            측정 체계를 복구하고, 체류한 사용자가 다음 행동을 하도록 퍼널을 다시 설계했습니다.
           </p>
+          <p class="scope"><b>책임 범위</b> · 전략 · 마케팅 · 데이터 · BD 총괄</p>
           <div class="chips">
-            <span class="chip">공공 수요 자동 수집</span>
-            <span class="chip">전문가 등록</span>
-            <span class="chip">기업 진단</span>
-            <span class="chip">AI 온보딩</span>
-            <span class="chip"><b>실거래 3건</b></span>
-            <span class="chip">AI 교육 <b>40강</b></span>
-            <span class="chip">도구 <b>31종</b></span>
-          </div>
-        </div>
-        <div class="shots">
-          <div class="shots-cap">실제 화면 — 공고 피드 · 수익 구조 (velor.kr, 캡처 시점)</div>
-          <div class="plates">
-            <figure class="plate">
-              <img src="images/velor-tenders.jpg" loading="lazy" alt="공고 피드 — 위촉직·평가위원·자문 공고를 한곳에 모아 매일 자동 갱신">
-              <figcaption><b>공고 피드</b> · 위촉직 386 · 생활일자리 12,537 · 입찰 8,091 — 매일 자동 갱신</figcaption>
-            </figure>
-            <figure class="plate">
-              <img src="images/velor-bm.jpg" loading="lazy" alt="수익 구조 4단계 — 자문 → 현장 → 채용 → 한국 진출">
-              <figcaption><b>수익 구조</b> · 자문 → 현장 → 채용 → 한국 진출 — 거래를 단계로 이어 LTV를 키우는 설계</figcaption>
-            </figure>
+            <span class="chip"><b>4.3만 → 11만</b> MAU</span>
+            <span class="chip">거래금액 목표 대비 <b>300%</b></span>
+            <span class="chip">Meta ROAS <b>643%</b></span>
+            <span class="chip">기술보증 <b>18억</b></span>
           </div>
         </div>
         <div class="moves">
-          <div class="move"><div class="move-l">문제</div><p>은퇴 전문가의 경력은 이력서 형식으로는 팔리지 않고, 기업은 검증된 전문가를 찾을 방법이 없었습니다.</p></div>
-          <div class="move"><div class="move-l">접근</div><p>공급보다 <b>수요를 먼저</b> 채웠습니다. 공공이 만든 위촉·평가·자문 공고를 자동 수집해 피드로 띄우고, 그 수요를 보고 전문가가 등록하게 설계했습니다. 화면·백엔드·AI 온보딩은 직접 구현했습니다.</p></div>
-          <div class="move"><div class="move-l">결과</div><p>실수요 공고 위에서 <b>실거래 3건</b> — 초기 검증 단계입니다. 유입 장치로 무료 AI 교육 40강 · 도구 31종을 운영 단계까지 올렸습니다.</p></div>
+          <div class="move"><div class="move-l">문제</div><p>광고비는 나가는데 무엇이 전환을 만드는지 알 수 없었습니다. 태깅이 깨져 채널별 성과 비교가 불가능했습니다.</p></div>
+          <div class="move"><div class="move-l">결정</div><p>캠페인을 늘리기 전에 <b>측정 체계</b>(GA4 · GTM · 서버사이드 트래킹)를 복구하고, 보고를 자동화해 팀이 매일 같은 숫자를 보게 했습니다.</p></div>
+          <div class="move"><div class="move-l">결과</div><p>MAU 4.3만 → 11만 · 거래금액 목표 대비 300% (Meta ROAS 643%). 기술보증 18억을 확보하고 AI 신뢰·추천 알고리즘 특허 5건을 등록했습니다.</p></div>
         </div>
-        <p class="case-foot"><a href="case-velor-ai.html">AI 교육 · 도구 · 자동 제작 상세 보기 →</a></p>
+        <div class="pair">
+          <div class="pair-c"><div class="pair-l">확인 가능한 근거</div><p><a href="https://www.fnnews.com/news/202603181553333897" target="_blank" rel="noopener">파이낸셜뉴스 보도 2026.03 ↗</a> · <a href="resume.html#ip">등록 특허 목록</a></p></div>
+          <div class="pair-c pilot"><div class="pair-l">파일럿 적용 포인트 · <a href="#plan">0–30일</a></div><p>체류형 트래픽에 시니어 커머스가 붙는 지점은 체류 바로 다음 한 걸음입니다. 첫 30일에 측정 체계를 맞추고 4060+ 세그먼트의 병목 3개를 숫자로 확정합니다.</p></div>
+        </div>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<!-- ADVISORY -->
+<section id="advisory">
+  <div class="wrap">
+    <div class="slabel">Advisory · 시니어 비즈니스 자문</div>
+    <h2>재직과 별개로 수행한 <em>시니어 산업 자문</em>.</h2>
+    <p class="ssub">아래 두 건은 재직 이력이 아니라 <b>자문</b>입니다. 커머스·매칭에 더해 시니어 커뮤니티와 주거까지, 시니어 고객의 생활 동선 앞뒤를 함께 봤습니다.</p>
+    <div class="adv">
+      <article class="case">
+        <div class="case-h">
+          <div class="case-eyebrow"><span class="num">A1</span><span class="tagp">자문 · 재직 아님</span></div>
+          <h3>시놀 — 시니어 라이프(5060 모임 · 만남 · 여행) 비즈니스 <em>자문</em></h3>
+          <p class="case-lede">투자 유치, 외부 협업, 중장기 사업전략, 사업계획서와 TIPS(정부지원 R&amp;D) 설계를 자문했습니다.</p>
+        </div>
+        <div class="pair">
+          <div class="pair-c"><div class="pair-l">확인 가능한 근거</div><p>자문 범위와 산출물은 미팅에서 직접 설명드립니다.</p></div>
+          <div class="pair-c pilot"><div class="pair-l">파일럿 적용 포인트 · <a href="#plan">60–90일</a></div><p>파일럿 성과가 나오면 본사업 확장에 필요한 사업계획·투자·정부지원 자금 구조를 같은 방식으로 설계합니다.</p></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="case-h">
+          <div class="case-eyebrow"><span class="num">A2</span><span class="tagp">자문 · 재직 아님</span></div>
+          <h3>대웅제약 — 시니어 레지던스 관련 <em>자문</em></h3>
+          <p class="case-lede">시니어 주거·레지던스 사업 모델과 운영·서비스 연계를 자문했습니다.</p>
+        </div>
+        <div class="pair">
+          <div class="pair-c"><div class="pair-l">확인 가능한 근거</div><p>자문 범위와 산출물은 미팅에서 직접 설명드립니다.</p></div>
+          <div class="pair-c pilot"><div class="pair-l">파일럿 적용 포인트 · <a href="#plan">60–90일</a></div><p>주거·레지던스 운영과 서비스를 잇는 구조를 복지·오프라인 거점 연계 매출 검증에 그대로 씁니다.</p></div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -522,10 +582,10 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
 <section id="how">
   <div class="wrap">
     <div class="slabel">How I Work</div>
-    <h2>팀과 AI를 <em>같이</em> 운영합니다.</h2>
+    <h2>운영 · 손익 · <em>신뢰</em> 중심으로 일합니다.</h2>
     <div class="how">
       <div class="hc">
-        <h4>조직을 만들고 키운 경험</h4>
+        <h4>조직을 만들고 손익을 책임집니다</h4>
         <p>전략본부를 신설해 3명에서 50명으로 키웠고, 부문 경영과 전략 · 마케팅 · 데이터 · BD를 총괄했습니다. 결과는 조직을 통해 만듭니다.</p>
       </div>
       <div class="hc">
@@ -533,8 +593,8 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
         <p>측정 체계와 자동 보고를 먼저 세웁니다. 논쟁이 아니라 같은 대시보드 위에서 결정하게 만드는 것이 제 역할입니다.</p>
       </div>
       <div class="hc">
-        <h4>AI는 실행 생산성을 높이는 운영 시스템</h4>
-        <p>역할을 나눠 맡기고 검증 루프를 걸되, 되돌릴 수 없는 결정은 사람이 승인합니다. 업무 일정 · 메모는 제가 만든 AI 비서 <a href="momois.html">모모는</a>으로 관리합니다.</p>
+        <h4>AI로 실행하고, 결정은 사람이 합니다</h4>
+        <p>반복 업무는 AI에 역할을 나눠 맡기고 검증 루프를 겁니다. 되돌릴 수 없는 결정은 사람이 승인합니다.</p>
       </div>
     </div>
   </div>
@@ -543,21 +603,29 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
 <!-- 90 DAYS -->
 <section id="plan" class="band">
   <div class="wrap">
-    <div class="slabel">First 90 Days</div>
-    <h2>합류하면 <em>90일 안에</em> 이렇게 하겠습니다.</h2>
+    <div class="slabel">90-Day Pilot Hypothesis</div>
+    <h2><em>90일</em> 시니어 비즈니스 파일럿 가설</h2>
+    <p class="ssub">함께할 회사의 사업 구조에 맞춰 조정하는 가설입니다. 확정 계획이 아니라 검토의 출발점이며, 검증 없이 약속하지 않습니다.</p>
     <div class="how">
       <div class="hc">
-        <h4>0–30일 · 진단 + 측정</h4>
-        <p>핵심 퍼널과 숫자를 확인하고, 가장 큰 병목 3개를 찾습니다.</p>
+        <h4>0–30일 · 진단</h4>
+        <p>체류 트래픽과 기존 커머스·고객 접점을 진단해 4060+ 세그먼트의 병목을 찾습니다.</p>
+        <span class="plan-ev">해 본 일 · <a href="#case-traffic">사례 04 측정 복구 · MAU 4.3만 → 11만</a></span>
       </div>
       <div class="hc">
-        <h4>30–60일 · Growth + BD</h4>
-        <p>실험과 제휴 파이프라인을 동시에 만듭니다.</p>
+        <h4>30–60일 · 파일럿 2건 동시 검증</h4>
+        <p>① 폐쇄형·큐레이션 커머스 안에서 시니어 건강·생활 특화 상품 파일럿<br>② 대형 커뮤니티·메신저 트래픽 × 시니어 전문인력·자문 B2B 매칭 파일럿</p>
+        <span class="plan-ev">해 본 일 · <a href="#case-commerce">① 사례 01 회원 +827%</a> · <a href="#case-matching">② 사례 02 거래액 250억 · VELOR</a></span>
       </div>
       <div class="hc">
-        <h4>60–90일 · Scale + Capital</h4>
-        <p>검증된 채널에 집중하고, 필요하면 IR · 재무 · 데이터룸까지 연결합니다.</p>
+        <h4>60–90일 · 성과 검증 및 본사업 확장</h4>
+        <p>전환율·단가를 확인하고, 복지·오프라인 거점 연계 매출을 검증한 뒤 장기 사업 구조를 협의합니다.</p>
+        <span class="plan-ev">해 본 일 · <a href="#case-scale">사례 03 연 매출 11억 → 207억</a> · <a href="#advisory">레지던스·커뮤니티 자문</a></span>
       </div>
+    </div>
+    <div class="plan-cta">
+      <a href="#contact" class="btn btn-p">이 가설로 미팅 요청하기</a>
+      <a href="https://drive.google.com/file/d/1uwp3MtjCbuPR-3ELRzBrX1ODXNszrivN/view" class="btn btn-o" target="_blank" rel="noopener">파일럿 가설 상세 (포트폴리오 PDF 5쪽)</a>
     </div>
   </div>
 </section>
@@ -578,16 +646,17 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
 <section id="career" class="band">
   <div class="wrap">
     <div class="slabel">Career</div>
-    <h2>기술에서 시작해 <em>사업으로</em> 넘어왔습니다.</h2>
+    <h2>커머스와 매칭 사업을 운영하고 <em>손익</em>을 책임져 왔습니다.</h2>
     <div class="tl">
-      <div class="tl-grp">재직 경력</div>
-      <div class="tlr"><span class="co">㈜어바웃피싱</span><span class="ro">부사장 / 경영총괄</span><span class="pd">2025.10 – 2026.06</span><span class="rs">측정 체계 복구 후 Meta ROAS 643% · MAU 4.3만 → 11만 · 기술보증 18억 · AI 특허 5건 등록</span></div>
-      <div class="tlr"><span class="co">㈜애즈유</span><span class="ro">부문대표 / 부사장</span><span class="pd">2023.05 – 2025.09</span><span class="rs">시니어 D2C 자사몰 회원 +827% · 매출 +187%</span></div>
-      <div class="tlr"><span class="co">㈜웍스메이트</span><span class="ro">부사장 / 경영총괄</span><span class="pd">2020.08 – 2022.12</span><span class="rs">매칭 13만 건 · 거래액 250억 · 투자 60억 · 조직 3→50명 · 지분매각 Exit</span></div>
+      <div class="tl-grp">커머스 · 매칭 · 플랫폼</div>
+      <div class="tlr"><span class="co">㈜애즈유</span><span class="ro">부문대표 / 부사장</span><span class="pd">2023.05 – 2025.09</span><span class="rs">시니어 D2C 건기식 자사몰 회원 +827% · 매출 +187% · 월 매출 3배</span></div>
+      <div class="tlr"><span class="co">㈜웍스메이트</span><span class="ro">부사장 / 경영총괄</span><span class="pd">2020.08 – 2022.12</span><span class="rs">누적 매칭 13만 건 · 거래액 250억 · 조직 3→50명 · 지분매각 Exit</span></div>
+      <div class="tlr"><span class="co">Smart Wisdom Group</span><span class="ro">총괄 이사 · 인도네시아 이커머스</span><span class="pd">2011.08 – 2018.07</span><span class="rs">연 매출 11억 → 207억 · 5개국 현지화 · 국영기업 채널 확보</span></div>
+      <div class="tlr"><span class="co">㈜어바웃피싱</span><span class="ro">부사장 / 경영총괄</span><span class="pd">2025.10 – 2026.06</span><span class="rs">MAU 4.3만 → 11만 · 거래금액 목표 대비 300% · 기술보증 18억</span></div>
+      <div class="tlr"><span class="co">VELOR (velor.kr)</span><span class="ro">창업자 · 시니어 전문지식 매칭</span><span class="pd">2026.01 – 현재</span><span class="rs">공공 수요 기반 매칭 · 실거래 3건, 초기 검증 단계</span></div>
       <div class="tl-grp">초기 경력</div>
-      <div class="tlr"><span class="co">Smart Wisdom Group</span><span class="ro">총괄 이사 · 인도네시아 이커머스 마켓플레이스</span><span class="pd">2011.08 – 2018.07</span><span class="rs">연 매출 11억 → 207억 · Red Herring Global 100 · 5개국 현지화</span></div>
-      <div class="tlr"><span class="co">ATHUB</span><span class="ro">대표이사 · IT 컨설팅</span><span class="pd">2004.02 – 2009.05</span><span class="rs">통신사 무선 콘텐츠 컨설팅 · 특허 10-0468514 · Microsoft 파트너 금상</span></div>
-      <div class="tlr"><span class="co">㈜인터파크 · 한국 Microsoft</span><span class="ro">솔루션사업부 팀장 · R&amp;D 연구원</span><span class="pd">1999.02 – 2002.11</span><span class="rs">FIFA 월드컵 온라인 판매 파트너 제안 기술 총괄 · MSSQL 국내·미국 동시 출시 참여</span></div>
+      <div class="tlr"><span class="co">ATHUB</span><span class="ro">대표이사 · IT 컨설팅</span><span class="pd">2004.02 – 2009.05</span><span class="rs">통신사 콘텐츠 컨설팅 5년 · 메신저 기반 지능형 에이전트 특허 10-0468514</span></div>
+      <div class="tlr"><span class="co">㈜인터파크 · 한국 Microsoft</span><span class="ro">솔루션사업부 팀장 · R&amp;D</span><span class="pd">1999.02 – 2002.11</span><span class="rs">월드컵 온라인 판매 파트너 제안 기술 총괄 · MSSQL 출시 참여</span></div>
     </div>
     <p class="note">Helsinki Executive MBA · University of Indonesia 경영전략 박사 수료 · 영어/인도네시아어 · 전체 연혁은 <a href="resume.html">이력서</a></p>
   </div>
@@ -599,13 +668,13 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
     <div class="slabel">Press</div>
     <h2>제3자가 확인해 준 <em>기록</em>.</h2>
     <div class="press">
-      <a class="pi" href="https://news.mt.co.kr/mtview.php?no=2021122217123512910" target="_blank" rel="noopener">
-        <div class="src">머니투데이 · 2021.12</div>
-        <div class="tt">웍스메이트, 건설 인력 서비스 프리A 투자 유치 — 한국투자파트너스</div>
-      </a>
       <a class="pi" href="https://megaeconomy.co.kr/news/newsview.php?ncode=1065598837841438" target="_blank" rel="noopener">
         <div class="src">메가경제 · 2025.04</div>
         <div class="tt">애즈유, 자사몰 리뉴얼로 건기식 D2C 혁신 — 김연재 경영총괄 주도</div>
+      </a>
+      <a class="pi" href="https://news.mt.co.kr/mtview.php?no=2021122217123512910" target="_blank" rel="noopener">
+        <div class="src">머니투데이 · 2021.12</div>
+        <div class="tt">웍스메이트, 건설 인력 서비스 프리A 투자 유치 — 한국투자파트너스</div>
       </a>
       <a class="pi" href="https://www.fnnews.com/news/202603181553333897" target="_blank" rel="noopener">
         <div class="src">파이낸셜뉴스 · 2026.03</div>
@@ -620,28 +689,29 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
   <div class="wrap">
     <div class="contact">
       <div>
-        <h2>다음 시장을 함께 만들겠습니다.</h2>
-        <p class="pos">CSO · CBO · 사업전략 · 신규사업개발 포지션을 찾고 있습니다.</p>
-        <p>회사 상황과 해결하려는 과제를 알려주시면, 첫 90일 동안 무엇을 할지 정리해 회신드리겠습니다.</p>
+        <h2>시니어 비즈니스 · 커머스 신규사업 파트너십을 제안합니다.</h2>
+        <p>사업 구조와 고객 접점을 알려주시면, 거래가 끊기는 지점과 90일 파일럿 가설을 정리해 회신드리겠습니다.</p>
         <div class="clist">
-          <a href="mailto:ilgam.jtbd@gmail.com?subject=%5B%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98%5D%20%EA%B9%80%EC%97%B0%EC%9E%AC%20CSO%2FCBO">ilgam.jtbd@gmail.com</a>
+          <a href="mailto:ilgam.jtbd@gmail.com?subject=%5B%ED%98%91%EC%97%85%20%C2%B7%20%EC%82%AC%EC%97%85%EA%B0%9C%EB%B0%9C%5D%20%EA%B9%80%EC%97%B0%EC%9E%AC">ilgam.jtbd@gmail.com</a>
           <a href="https://www.linkedin.com/in/wisdomkim" target="_blank" rel="noopener">linkedin.com/in/wisdomkim</a>
-          <a href="https://velor.kr" target="_blank" rel="noopener">velor.kr — 서비스로 검증한 사업 가설</a>
+          <a href="https://velor.kr" target="_blank" rel="noopener">velor.kr — 시니어 전문지식 매칭 서비스</a>
         </div>
       </div>
-      <div class="dl">
-        <a class="pri" href="mailto:ilgam.jtbd@gmail.com?subject=%5B%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98%5D%20%EA%B9%80%EC%97%B0%EC%9E%AC%20CSO%2FCBO">채용 문의하기</a>
-        <a href="김연재_이력서_2026.pdf" download>이력서 PDF (A4 2쪽)</a>
-        <a href="김연재_자기소개서_2026.pdf" download>자기소개서 PDF</a>
+      <div class="dl" id="docs">
+        <a class="pri" href="mailto:ilgam.jtbd@gmail.com?subject=%5B%ED%98%91%EC%97%85%20%C2%B7%20%EC%82%AC%EC%97%85%EA%B0%9C%EB%B0%9C%5D%20%EA%B9%80%EC%97%B0%EC%9E%AC">협업 · 사업개발 문의하기</a>
+        <a href="https://drive.google.com/file/d/19ypa-ASIeD5kxV_J2--2vubUOybLctIL/view" target="_blank" rel="noopener">이력서 PDF (2쪽)</a>
+        <a href="https://drive.google.com/file/d/1uwp3MtjCbuPR-3ELRzBrX1ODXNszrivN/view" target="_blank" rel="noopener">시니어 비즈니스 포트폴리오 PDF (5쪽)</a>
+        <a href="https://drive.google.com/file/d/1p3s17mdjBkudn5uHaQfJw4yR5nQcnG29/view" target="_blank" rel="noopener">자기소개서 PDF (1쪽)</a>
+        <a href="https://drive.google.com/file/d/1xLTgGqCBC8ub5ex0p8NHoJT3cRFfdzy8/view" target="_blank" rel="noopener">Executive MBA 학위증 (Helsinki)</a>
+        <a href="https://drive.google.com/file/d/1FlJCsCkmGJOqYGSgyaiRa8mZRVk70GjW/view" target="_blank" rel="noopener">아시아지역전문가 증서</a>
         <a href="resume.html">이력서 웹으로 보기</a>
-        <a href="cover-letter.html">자기소개서 웹으로 보기</a>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="wrap"><div class="docnav"><span class="docnav-l">문서 이동</span><a href="index.html" class="on">포트폴리오</a><a href="resume.html">이력서</a><a href="cover-letter.html">자기소개서</a><a href="case-velor-ai.html">VELOR 상세</a><a href="momois.html">모모는 상세</a><a href="김연재_이력서_2026.pdf" download>이력서 PDF</a><a href="김연재_자기소개서_2026.pdf" download>자기소개서 PDF</a></div><div class="copy">© 2026 김연재 YJ Kim · ilgam.jtbd@gmail.com</div></div>
+  <div class="wrap"><div class="docnav"><span class="docnav-l">문서 이동</span><a href="index.html" class="on">포트폴리오</a><a href="resume.html">이력서</a><a href="case-velor-ai.html">VELOR 상세</a><a href="https://drive.google.com/file/d/19ypa-ASIeD5kxV_J2--2vubUOybLctIL/view" target="_blank" rel="noopener">이력서 PDF</a><a href="https://drive.google.com/file/d/1uwp3MtjCbuPR-3ELRzBrX1ODXNszrivN/view" target="_blank" rel="noopener">포트폴리오 PDF</a></div><div class="copy">© 2026 김연재 YJ Kim · ilgam.jtbd@gmail.com</div></div>
 </footer>
 
 </body>
