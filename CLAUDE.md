@@ -6,7 +6,7 @@
 | --- | --- |
 | `index.html` | 포트폴리오 — 시니어 비즈니스 중점 (사례 4건, 390px ≤ 12화면). 링크드인에 걸린 기본 URL이라 외부 경영진·사업 파트너가 먼저 연다 |
 | `resume.html` | 이력서 — **A4 2쪽 고정**, 상단 PORTFOLIO·VELOR 하이퍼링크. 경력 순서 애즈유 → 웍스메이트 → Smart Wisdom → 어바웃피싱 → VELOR |
-| `cover-letter.html` | 자기소개서(구버전, 2026-10 입사지원 기준) — 어디서도 링크하지 않는다. 자기소개서 PDF 도 걸지 않는다 (2026-12-12) |
+| `cover-letter.html` · `momois.html` | 옛 자기소개서·모모는 페이지. 2026-12-12 부터 noindex 이동 안내 페이지(원문은 git 기록). sitemap 에 넣지 않고 어디서도 링크하지 않는다. `김연재_자기소개서_2026.pdf` 는 파일만 보관(삭제는 은실장 확인 뒤) |
 | `case-velor-ai.html` | VELOR 사례 상세 (index CASE 04 에서 링크) |
 | `.claude/facts.json` | **사실의 정본** — 경력·수치·비공개 목록·디자인 토큰 |
 | `scripts/check-facts.mjs` | 정본 ↔ 문서 대조 (의존성 없음) |
@@ -27,7 +27,7 @@
 
 ## 문서 4종은 서로 오갈 수 있어야 합니다
 
-`index` · `resume` · `cover-letter` · `case-velor-ai` 는 **상단 `.doctabs` 탭**(현재 문서는 `.on`)과
+`index` · `resume` · `case-velor-ai` 는 **상단 `.doctabs` 탭**(현재 문서는 `.on`)과
 **하단 `.docnav` 이동 링크**로 연결돼 있습니다. 외부 경영진이 어느 페이지를 열어도 포트폴리오·경력 요약·VELOR 상세로
 바로 넘어갈 수 있어야 하기 때문입니다. 페이지를 새로 만들면 두 곳 모두에 추가하고,
 기존 4종의 `.docnav` 에도 새 페이지를 넣으십시오. 인쇄에서는 둘 다 `display:none` 입니다.
@@ -39,7 +39,7 @@
 
 ## 절대 하지 않는 것
 
-- Sealo · 모모는 · 자문 · 아키마켓을 index · resume 에 올리는 것 (모모는은 2026-12 부터 index·resume 비노출, momois.html 파일은 보관). VELOR 는 사례 02와 이력서 '현재 프로젝트'로만, "실거래 3건 · 초기 검증 단계"로 쓰고 공고 수를 성과로 쓰지 않는다
+- Sealo · 모모는 · 자문 · 아키마켓을 index · resume 에 올리는 것 (모모는은 2026-12 부터 index·resume 비노출, momois.html 은 이동 안내 페이지). VELOR 는 사례 02와 이력서 '현재 프로젝트'로만, "실거래 3건 · 초기 검증 단계"로 쓰고 공고 수를 성과로 쓰지 않는다
 - 이력서 PDF 를 2쪽 넘기는 것. 사이트 다운로드는 `facts.json` 의 `downloads`(Google Drive 공개 링크)만 쓴다 — 성적증명서(생년월일·학번 노출)와 Drive 폴더 링크는 걸지 않는다
 - index 에 "직접"을 10회 넘게 쓰는 것 — 재직 사례는 총괄·주도·설계·조직을 통해 실행
 - 조직 규모·보고 라인·예산을 추측해 채우는 것 — 정본 `scope` 에 값이 있을 때만 표시
