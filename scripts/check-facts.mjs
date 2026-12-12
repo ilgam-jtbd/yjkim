@@ -91,8 +91,14 @@ for (const d of F.docs) {
 // 6a) 금지어 — 협업 검토 대상 회사·브랜드·인명, 비노출 브랜드, 구버전 수치, 구직 프레이밍
 {
   const FT = F.forbidden_terms;
+  // 문서 3종 밖의 공개 파일(llms.txt 등)도 금지어 대조 대상이다 (2026-12-13)
+  const extra = {};
+  if (FT) for (const d of FT.files) if (!(d in docs)) {
+    try { extra[d] = readFileSync(join(ROOT, d), 'utf8'); } catch { fail.push(`${d}: forbidden_terms.files 에 있지만 파일이 없습니다`); }
+  }
+  const src = (d) => docs[d] ?? extra[d] ?? '';
   if (FT) for (const d of FT.files) {
-    const raw = docs[d];
+    const raw = src(d);
     for (const t of FT.terms) {
       const n = raw.split(t).length - 1;
       if (n) fail.push(`${d}: 금지어 "${t}" ${n}회`);
@@ -105,8 +111,8 @@ for (const d of F.docs) {
       if (!byLen.has(len)) byLen.set(len, new Set());
       byLen.get(len).add(sha256);
     }
-    for (const d of F.docs) {
-      const raw = docs[d];
+    for (const d of [...new Set([...F.docs, ...FT.files])]) {
+      const raw = src(d);
       const hits = new Map();
       for (const [len, set] of byLen) {
         for (let i = 0; i + len <= raw.length; i++) {
