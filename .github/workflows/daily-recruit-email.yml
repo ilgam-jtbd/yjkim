@@ -1,6 +1,6 @@
-name: Daily Recruit Digest Email
+name: YJ 사이트 다이제스트
 
-# 평일(월~금) 오전 11:00 KST = 02:00 UTC 에 채용 타깃 다이제스트 메일 발송.
+# 평일(월~금) 오전 11:00 KST = 02:00 UTC 에 YJ 사이트 다이제스트 메일 발송 (2026-12-13 이름 중립화, 내용은 그대로).
 # 발송은 Gmail SMTP 사용. 아래 레포 시크릿 2개가 필요합니다(직접 추가):
 #   MAIL_USERNAME = 발송 Gmail 주소 (ilgam.jtbd@gmail.com)
 #   MAIL_PASSWORD = 해당 Gmail 계정의 "앱 비밀번호"(2단계 인증 후 발급, 16자리)
@@ -45,13 +45,13 @@ jobs:
           cat > email_body.html <<HTML
           <div style="font-family:'Apple SD Gothic Neo',sans-serif;max-width:640px;margin:0 auto;color:#212529">
             <div style="background:#0F1C33;color:#fff;padding:18px 20px;border-radius:12px 12px 0 0">
-              <div style="font-size:12px;letter-spacing:.1em;color:#0EA5E9;font-weight:700">RECRUIT RADAR · 데일리</div>
-              <div style="font-size:18px;font-weight:800;margin-top:4px">김연재 YJ KIM · 채용 타깃 다이제스트</div>
+              <div style="font-size:12px;letter-spacing:.1em;color:#0EA5E9;font-weight:700">YJ DIGEST · 데일리</div>
+              <div style="font-size:18px;font-weight:800;margin-top:4px">YJ Kim · YJ 사이트 다이제스트</div>
               <div style="font-size:13px;color:rgba(255,255,255,.7);margin-top:4px">$TODAY · CSO·대표·마케팅 / 시니어 비즈니스·성장 스타트업</div>
             </div>
             <div style="border:1px solid #E9ECEF;border-top:none;border-radius:0 0 12px 12px;padding:18px 20px">
               <p style="margin:0 0 14px;font-size:14px">대시보드에서 실시간 검색·타깃 적합도를 확인하세요:</p>
-              <p style="margin:0 0 18px"><a href="https://ilgam-jtbd.github.io/yjkim/collect/" style="background:#2563EB;color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-weight:700;font-size:14px">📊 채용 타깃 대시보드 열기</a></p>
+              <p style="margin:0 0 18px"><a href="https://ilgam-jtbd.github.io/yjkim/collect/" style="background:#2563EB;color:#fff;text-decoration:none;padding:9px 16px;border-radius:8px;font-weight:700;font-size:14px">대시보드 열기</a></p>
 
               <div style="font-size:13px;font-weight:800;color:#0F1C33;margin:0 0 8px">① 직무별 실시간 채용 검색</div>
               <ul style="margin:0 0 18px;padding-left:18px;font-size:13px;line-height:1.9">
@@ -84,7 +84,7 @@ jobs:
           secure: true
           username: ${{ secrets.MAIL_USERNAME }}
           password: ${{ secrets.MAIL_PASSWORD }}
-          from: 채용 레이더 <${{ secrets.MAIL_USERNAME }}>
+          from: YJ 사이트 다이제스트 <${{ secrets.MAIL_USERNAME }}>
           to: ilgam.jtbd@gmail.com
-          subject: "[채용 레이더] 평일 데일리 — CSO·대표·시니어 비즈니스 타깃"
+          subject: "[YJ 사이트 다이제스트] 평일 데일리 — 시니어 비즈니스"
           html_body: file://email_body.html
