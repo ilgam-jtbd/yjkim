@@ -4,12 +4,14 @@ on:
   pull_request:
     paths:
       - '*.html'
+      - 'llms.txt'
       - '.claude/facts.json'
       - 'scripts/check-facts.mjs'
   push:
     branches: [main]
     paths:
       - '*.html'
+      - 'llms.txt'
       - '.claude/facts.json'
       - 'scripts/check-facts.mjs'
   workflow_dispatch:
