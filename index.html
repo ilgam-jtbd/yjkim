@@ -304,28 +304,137 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
 .docnav a:not(.on):hover{border-color:var(--primary);color:var(--primary)}
 @media print{.doctabs,.docnav{display:none!important}}
 @media(max-width:640px){.doctabs a{padding:.3rem .58rem;font-size:.79rem;min-height:34px}.docnav a{min-height:36px;padding:.3rem .7rem;font-size:.8rem}.docnav{padding-top:.7rem}}
+/* FAQ */
+.faq{max-width:820px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;font-weight:700;font-size:1.02rem;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-family:var(--mono);font-weight:700;color:var(--primary);flex:none}
+.faq details[open] summary::after{content:'\2212'}
+.faq p{padding:0 0 1.1rem;color:var(--ink-2);line-height:1.7}
+@media print{.faq details{break-inside:avoid}}
 </style>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"ProfilePage",
-  "mainEntity":{
-    "@type":"Person",
-    "image":"https://ilgam-jtbd.github.io/yjkim/images/profile.jpg",
-    "name":"김연재",
-    "alternateName":"YJ Kim",
-    "jobTitle":"시니어 비즈니스 · 커머스 · 플랫폼 매칭 | 신사업 파트너 · 사업총괄",
-    "url":"https://ilgam-jtbd.github.io/yjkim/",
-    "email":"mailto:ilgam.jtbd@gmail.com",
-    "address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"},
-    "description":"양면 시장을 설계하고 손익과 Exit까지 책임진 사업 리더. 시니어 커머스와 전문인력 매칭 비즈니스를 만듭니다. 시니어 D2C 회원 +827% · 누적 매칭 13만 건 · 거래액 250억 · 지분매각 Exit.",
-    "knowsAbout":["시니어 비즈니스","5060 시장","시니어 신사업","시니어 커머스","D2C 커머스","플랫폼 매칭","시니어 전문인력 매칭","양면시장 설계","체류 트래픽 수익화","신사업 파트너십","사업총괄","투자유치·사업계획서·TIPS 자문","시니어 레지던스 자문"],
-    "knowsLanguage":["한국어","English","Bahasa Indonesia"],
-    "alumniOf":[{"@type":"CollegeOrUniversity","name":"Helsinki School of Economics (Executive MBA)"},{"@type":"CollegeOrUniversity","name":"University of Indonesia"}],
-    "award":["Red Herring Global 100 (2012)","Microsoft 파트너 금상 (2004)","등록 특허 6건 (10-2947624 외)"],
-    "sameAs":["https://www.linkedin.com/in/wisdomkim","https://velor.kr"]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ProfilePage",
+   "@id": "https://ilgam-jtbd.github.io/yjkim/#profile",
+   "url": "https://ilgam-jtbd.github.io/yjkim/",
+   "name": "김연재(YJ Kim) — 시니어 비즈니스 포트폴리오",
+   "inLanguage": "ko-KR",
+   "mainEntity": {
+    "@id": "https://ilgam-jtbd.github.io/yjkim/#person"
+   },
+   "dateModified": "2026-12-13"
   },
-  "dateModified":"2026-12-12"
+  {
+   "@type": "Person",
+   "@id": "https://ilgam-jtbd.github.io/yjkim/#person",
+   "image": "https://ilgam-jtbd.github.io/yjkim/images/profile.jpg",
+   "name": "김연재(YJ Kim)",
+   "alternateName": [
+    "YJ Kim",
+    "김연재"
+   ],
+   "jobTitle": "시니어 비즈니스 · 커머스 · 플랫폼 매칭 | 신사업 파트너 · 사업총괄",
+   "url": "https://ilgam-jtbd.github.io/yjkim/",
+   "email": "mailto:ilgam.jtbd@gmail.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Seoul",
+    "addressCountry": "KR"
+   },
+   "description": "양면 시장을 설계하고 손익과 Exit까지 책임진 사업 리더. 시니어 커머스와 전문인력 매칭 비즈니스를 만듭니다. 시니어 D2C 회원 +827% · 누적 매칭 13만 건 · 거래액 250억 · 지분매각 Exit.",
+   "knowsAbout": [
+    "시니어 비즈니스",
+    "5060 시장",
+    "시니어 신사업",
+    "시니어 커머스",
+    "D2C 커머스",
+    "플랫폼 매칭",
+    "시니어 전문인력 매칭",
+    "양면시장 설계",
+    "체류 트래픽 수익화",
+    "신사업 파트너십",
+    "사업총괄",
+    "투자유치·사업계획서·TIPS 자문",
+    "시니어 레지던스 자문"
+   ],
+   "knowsLanguage": [
+    "한국어",
+    "English",
+    "Bahasa Indonesia"
+   ],
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Helsinki School of Economics (Executive MBA)"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "University of Indonesia"
+    }
+   ],
+   "award": [
+    "Red Herring Global 100 (2012)",
+    "Microsoft 파트너 금상 (2004)",
+    "등록 특허 6건 (10-2947624 외)"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/wisdomkim",
+    "https://velor.kr"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://ilgam-jtbd.github.io/yjkim/#faq",
+   "inLanguage": "ko-KR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "어떤 협업을 제안할 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "시니어 비즈니스 · 커머스 · 플랫폼 매칭 분야의 신사업 파트너십입니다. 큐레이션 커머스, B2B 시니어 전문인력·자문 매칭, 생애 이벤트·팬덤 패키지, 복지·오프라인 시니어 거점 연계 네 가지 BM 가설을 함께할 회사의 사업 구조에 맞춰 조정합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "협업은 어떤 방식으로 진행되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "90일 파일럿으로 시작합니다. 0–30일 진단, 30–60일 파일럿, 60–90일 성과 검증 순서로 진행합니다. 초기 90일은 자문·사업개발(BD) 파트너 형태로 검증하고, 성과에 따라 본사업 역할과 조건을 협의합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "자문은 어떤 범위까지 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "투자 유치, 외부 협업, 중장기 사업전략, 사업계획서와 TIPS(정부지원 R&D) 설계, 시니어 주거·레지던스 사업 모델과 운영·서비스 연계를 자문합니다. 자문 이력은 재직 이력과 구분해 표기합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "성과는 어디서 확인할 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "등록 특허 6건은 특허번호로, 언론 보도 3건은 원문 링크로, 시니어 전문지식 매칭 서비스는 라이브 사이트 velor.kr에서 확인할 수 있습니다. 자문 범위와 산출물은 미팅에서 설명드립니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "연락은 어떻게 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "이메일 ilgam.jtbd@gmail.com 또는 링크드인 linkedin.com/in/wisdomkim으로 연락해 주십시오. 사업 구조와 고객 접점을 알려주시면 거래가 끊기는 지점과 신사업 BM·90일 파일럿 가설을 정리해 회신드립니다."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -732,6 +841,21 @@ footer{padding:.5rem 0 1.5rem;text-align:center;color:var(--ink-3);font-size:.82
         <div class="src">파이낸셜뉴스 · 2026.03</div>
         <div class="tt">어바웃피싱, 선상낚시 통합 예약 서비스 공식 오픈</div>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="slabel">FAQ</div>
+    <h2>자주 받는 <em>질문 다섯 가지</em>.</h2>
+    <div class="faq">
+      <details><summary>어떤 협업을 제안할 수 있나요?</summary><p>시니어 비즈니스 · 커머스 · 플랫폼 매칭 분야의 신사업 파트너십입니다. 큐레이션 커머스, B2B 시니어 전문인력·자문 매칭, 생애 이벤트·팬덤 패키지, 복지·오프라인 시니어 거점 연계 네 가지 BM 가설을 함께할 회사의 사업 구조에 맞춰 조정합니다.</p></details>
+      <details><summary>협업은 어떤 방식으로 진행되나요?</summary><p>90일 파일럿으로 시작합니다. 0–30일 진단, 30–60일 파일럿, 60–90일 성과 검증 순서로 진행합니다. 초기 90일은 자문·사업개발(BD) 파트너 형태로 검증하고, 성과에 따라 본사업 역할과 조건을 협의합니다.</p></details>
+      <details><summary>자문은 어떤 범위까지 하나요?</summary><p>투자 유치, 외부 협업, 중장기 사업전략, 사업계획서와 TIPS(정부지원 R&amp;D) 설계, 시니어 주거·레지던스 사업 모델과 운영·서비스 연계를 자문합니다. 자문 이력은 재직 이력과 구분해 표기합니다.</p></details>
+      <details><summary>성과는 어디서 확인할 수 있나요?</summary><p>등록 특허 6건은 특허번호로, 언론 보도 3건은 원문 링크로, 시니어 전문지식 매칭 서비스는 라이브 사이트 velor.kr에서 확인할 수 있습니다. 자문 범위와 산출물은 미팅에서 설명드립니다.</p></details>
+      <details><summary>연락은 어떻게 하나요?</summary><p>이메일 ilgam.jtbd@gmail.com 또는 링크드인 linkedin.com/in/wisdomkim으로 연락해 주십시오. 사업 구조와 고객 접점을 알려주시면 거래가 끊기는 지점과 신사업 BM·90일 파일럿 가설을 정리해 회신드립니다.</p></details>
     </div>
   </div>
 </section>
