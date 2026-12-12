@@ -85,6 +85,6 @@ jobs:
           username: ${{ secrets.MAIL_USERNAME }}
           password: ${{ secrets.MAIL_PASSWORD }}
           from: 채용 레이더 <${{ secrets.MAIL_USERNAME }}>
-          to: wisdom.yjkim@gmail.com
+          to: ilgam.jtbd@gmail.com
           subject: "[채용 레이더] 평일 데일리 — CSO·대표·시니어 비즈니스 타깃"
           html_body: file://email_body.html
