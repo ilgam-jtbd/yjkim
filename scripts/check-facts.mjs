@@ -168,6 +168,14 @@ for (const d of F.docs) {
   }
 }
 
+// 12) 사이트 배포는 공개 파일만 — 정본·금지어·감사 기록(.claude/, CLAUDE.md)이 사이트 주소로 열리면 안 된다 (2026-12-13)
+{
+  let wf = '';
+  try { wf = readFileSync(join(ROOT, '.github/workflows/static.yml'), 'utf8'); } catch {}
+  if (/path:\s*'\.'/.test(wf)) fail.push(".github/workflows/static.yml: 저장소 전체를 배포합니다 — _site 에 공개 파일만 모아 올리십시오");
+  if (/cp[^\n]*(CLAUDE\.md|\.claude|harness|scripts)/.test(wf)) fail.push('.github/workflows/static.yml: 내부 파일을 _site 로 복사합니다');
+}
+
 const out = (label, arr) => arr.forEach((m) => console.log(`${label} ${m}`));
 out('✗', fail);
 out('!', warn);
