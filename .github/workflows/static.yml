@@ -47,6 +47,10 @@ jobs:
           cp llms.txt _site/
           cp 김연재_이력서_2026.pdf _site/
           cp -R images _site/images
+          cp insights.html _site/
+          mkdir -p _site/insights
+          # 글 틀(_template.html)은 공개하지 않는다
+          find insights -maxdepth 1 -name '*.html' ! -name '_template.html' -exec cp {} _site/insights/ \;
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
