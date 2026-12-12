@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 반응형 검증 + 이력서·자기소개서 PDF 재생성.
+// 반응형 검증 + 이력서 PDF 재생성.
 // 사용:  node scripts/render.mjs [--no-pdf]
 //
 // 웹폰트: 이 실행 환경의 Chromium 은 프록시를 타지 못해 CDN 폰트(Pretendard·Google Fonts)를

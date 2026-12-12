@@ -6,7 +6,7 @@
 | --- | --- |
 | `index.html` | 포트폴리오 — 시니어 비즈니스 중점 (사례 4건, 390px ≤ 12화면). 링크드인에 걸린 기본 URL이라 외부 경영진·사업 파트너가 먼저 연다 |
 | `resume.html` | 이력서 — **A4 2쪽 고정**, 상단 PORTFOLIO·VELOR 하이퍼링크. 경력 순서 애즈유 → 웍스메이트 → Smart Wisdom → 어바웃피싱 → VELOR |
-| `cover-letter.html` · `momois.html` | 옛 자기소개서·모모는 페이지. 2026-12-12 부터 noindex 이동 안내 페이지(원문은 git 기록). sitemap 에 넣지 않고 어디서도 링크하지 않는다. `김연재_자기소개서_2026.pdf` 는 파일만 보관(삭제는 은실장 확인 뒤) |
+| `cover-letter.html` · `momois.html` | 옛 자기소개서·모모는 페이지. 2026-12-12 부터 noindex 이동 안내 페이지(원문은 git 기록). sitemap 에 넣지 않고 어디서도 링크하지 않는다. `김연재_자기소개서_2026.pdf` 는 2026-12-12 은실장 지시로 저장소에서 삭제했다. 다시 만들거나 올리지 않는다 |
 | `case-velor-ai.html` | VELOR 사례 상세 (index CASE 04 에서 링크) |
 | `.claude/facts.json` | **사실의 정본** — 경력·수치·비공개 목록·디자인 토큰 |
 | `scripts/check-facts.mjs` | 정본 ↔ 문서 대조 (의존성 없음) |
