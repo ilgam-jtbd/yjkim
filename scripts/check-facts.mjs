@@ -162,6 +162,7 @@ for (const d of F.docs) {
     if (/자기소개서|CSO|CBO|모모는|momois/.test(text(h))) fail.push(`${d}: 옛 페이지 본문이 남아 있습니다 — 이동 안내만 두십시오`);
     if (sm.includes(d)) fail.push(`sitemap.xml: 옛 페이지 ${d} 가 올라 있습니다`);
   }
+  try { readFileSync(join(ROOT, '김연재_자기소개서_2026.pdf')); fail.push('김연재_자기소개서_2026.pdf: 2026-12-12 삭제한 옛 자기소개서 PDF 가 다시 들어왔습니다'); } catch {}
   for (const d of F.docs) for (const l of F.legacy_pages || []) {
     if (docs[d].includes(`href="${l}"`)) fail.push(`${d}: 옛 페이지 ${l} 를 링크합니다`);
   }
