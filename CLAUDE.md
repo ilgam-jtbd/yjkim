@@ -55,11 +55,11 @@
 - 확인되지 않은 수치를 쓰는 것 — 캡처값은 `(캡처 시점)` 을 붙이고, 근거가 없으면 아예 쓰지 않는다
 - 진행 중인 것을 완료처럼 쓰는 것
 - 구직 프레이밍 — 상단 포지셔닝은 **시니어 비즈니스 · 커머스 · 플랫폼 매칭 | 신사업 파트너 · 사업총괄** 입니다 (2026-12 은실장 지시). "CSO · CBO 포지션을 찾고 있습니다" · "채용 문의" · "지분 중시" 같은 표현을 되살리지 않는다. 문의는 "협업 · 사업개발 문의"
-- `facts.json` 의 `forbidden_terms`(협업 검토 대상 회사·브랜드·인명, 시놀·피클·모모는, 구버전 수치 25만·350억 등)를 index·resume 에 넣는 것 — check-facts 가 막는다
+- `facts.json` 의 `forbidden_terms`(협업 검토 대상 회사·브랜드·인명, 시놀·피클·모모는, 구버전 수치 25만·350억 등)를 index·resume 에 넣는 것 — check-facts 가 막는다. 협업 검토 대상 이름은 원문 대신 `forbidden_terms.hashed`(sha256·글자 수)로만 둔다 — 이 공개 저장소에 원문을 다시 쓰지 않는다
 - 시크릿을 채팅·커밋·PR 본문에 적는 것 (`MAIL_USERNAME` / `MAIL_PASSWORD` 는 GitHub Settings 에서만)
 
 ## 환경 메모
 
 - `ilgam-jtbd.github.io` 는 이 실행 환경의 프록시에서 **403** 이 납니다. 배포 확인은 Actions 결과로 합니다.
-- `.github/workflows/daily-recruit-email.yml` 은 평일 11:00 KST (`cron: 0 2 * * 1-5`) 발송. 시크릿이 없으면 건너뜁니다.
+- `.github/workflows/daily-recruit-email.yml` (이름 「YJ 사이트 다이제스트」, 파일 이름은 기록 연속성 때문에 유지) 은 평일 11:00 KST (`cron: 0 2 * * 1-5`) 발송. 시크릿이 없으면 건너뜁니다.
 - headless Chromium 은 프록시를 타지 못해 CDN 폰트(jsdelivr·Google Fonts)를 받지 못합니다. `scripts/fetch-fonts.sh` 로 로컬 캐시를 만든 뒤 렌더하십시오 — 없으면 PDF 가 대체 서체로 나갑니다.

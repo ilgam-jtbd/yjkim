@@ -2,6 +2,7 @@
 // 정본(.claude/facts.json)과 사이트 문서를 대조한다.
 // 의존성 없음 — node scripts/check-facts.mjs
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -95,6 +96,25 @@ for (const d of F.docs) {
     for (const t of FT.terms) {
       const n = raw.split(t).length - 1;
       if (n) fail.push(`${d}: 금지어 "${t}" ${n}회`);
+    }
+  }
+  // 협업 검토 대상 이름은 해시로만 보관한다 (2026-12-13) — 문서 3종 전체를 글자 수별로 훑어 대조
+  if (FT && FT.hashed) {
+    const byLen = new Map();
+    for (const { len, sha256 } of FT.hashed) {
+      if (!byLen.has(len)) byLen.set(len, new Set());
+      byLen.get(len).add(sha256);
+    }
+    for (const d of F.docs) {
+      const raw = docs[d];
+      const hits = new Map();
+      for (const [len, set] of byLen) {
+        for (let i = 0; i + len <= raw.length; i++) {
+          const h = createHash('sha256').update(raw.slice(i, i + len)).digest('hex');
+          if (set.has(h)) hits.set(h, (hits.get(h) || 0) + 1);
+        }
+      }
+      for (const [h, n] of hits) fail.push(`${d}: 해시 금지어(${h.slice(0, 8)}…) ${n}회 — 협업 검토 대상 이름이 들어 있습니다`);
     }
   }
 }
