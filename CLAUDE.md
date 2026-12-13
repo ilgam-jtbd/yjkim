@@ -8,6 +8,7 @@
 | `resume.html` | 이력서 — **A4 2쪽 고정**, 상단 PORTFOLIO·VELOR 하이퍼링크. 경력 순서 애즈유 → 웍스메이트 → Smart Wisdom → 어바웃피싱 → VELOR |
 | `cover-letter.html` · `momois.html` | 옛 자기소개서·모모는 페이지. 2026-12-12 부터 noindex 이동 안내 페이지(원문은 git 기록). sitemap 에 넣지 않고 어디서도 링크하지 않는다. `김연재_자기소개서_2026.pdf` 는 2026-12-12 은실장 지시로 저장소에서 삭제했다. 다시 만들거나 올리지 않는다 |
 | `case-velor-ai.html` | VELOR 사례 상세 (index CASE 04 에서 링크) |
+| `insights.html` · `insights/` | 인사이트(글 원문) 목록과 글. 상단 탭은 390px 폭 때문에 3개로 두고 인사이트는 하단 `.docnav` 에만 둔다. 첫 글 공개 전까지 목록은 noindex. 새 글은 `insights/_template.html`(배포 제외)을 복사해 쓰고, 공개(머지)는 은실장 확인 뒤 |
 | `.claude/facts.json` | **사실의 정본** — 경력·수치·비공개 목록·디자인 토큰 |
 | `scripts/check-facts.mjs` | 정본 ↔ 문서 대조 (의존성 없음) |
 | `scripts/render.mjs` | 반응형 검증 + PDF 재생성 (puppeteer) |

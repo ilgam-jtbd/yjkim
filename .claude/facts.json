@@ -414,7 +414,8 @@
     "files": [
       "index.html",
       "resume.html",
-      "llms.txt"
+      "llms.txt",
+      "insights.html"
     ],
     "terms": [
       "피클",
@@ -464,5 +465,6 @@
     "cover-letter.html",
     "momois.html"
   ],
-  "_legacy_pages": "2026-12-12 은실장 지시('한 번에 반영'): 옛 자기소개서·모모는 페이지는 파일을 지우지 않고 noindex 이동 안내 페이지로 교체했다(원문은 git 기록). sitemap 에서 뺐다. 김연재_자기소개서_2026.pdf 는 2026-12-12 은실장 지시로 저장소에서 삭제했다(다시 올리지 않는다)."
+  "_legacy_pages": "2026-12-12 은실장 지시('한 번에 반영'): 옛 자기소개서·모모는 페이지는 파일을 지우지 않고 noindex 이동 안내 페이지로 교체했다(원문은 git 기록). sitemap 에서 뺐다. 김연재_자기소개서_2026.pdf 는 2026-12-12 은실장 지시로 저장소에서 삭제했다(다시 올리지 않는다).",
+  "_insights": "2026-12-13: 인사이트 섹션 틀. insights.html(목록, 첫 글 공개 전 noindex)과 insights/_template.html(글 틀, 배포 제외). 글 공개는 은실장 확인 뒤. 글 파일도 forbidden_terms.files 에 추가한다."
 }
