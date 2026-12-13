@@ -27,7 +27,7 @@
 
 ## 배포 범위와 공유 이미지
 
-- 사이트에는 `.github/workflows/static.yml` 이 `_site` 에 모은 공개 파일만 올라갑니다(HTML 5개, sitemap, llms.txt, og-image, images/, 이력서 PDF).
+- 사이트에는 `.github/workflows/static.yml` 이 `_site` 에 모은 공개 파일만 올라갑니다(HTML 5개, sitemap, llms.txt, ga4.js, og-image, images/, 이력서 PDF).
   `CLAUDE.md` · `.claude/` · `harness/` · `scripts/` 는 사이트 주소로 열리지 않습니다. 공개 파일을 새로 만들면 그 목록에 추가하십시오.
   저장소 자체는 공개이므로 GitHub 에서는 여전히 보입니다.
 - `og-image.png` (링크 공유 미리보기)는 `scripts/make-og.py` 로 만듭니다. 상단 포지셔닝이나 대표 수치를 바꾸면 이 이미지도 다시 만드십시오.
