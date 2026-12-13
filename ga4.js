@@ -4,7 +4,7 @@
  * 방문 통계 안내(data-ga-note)는 측정이 켜질 때만 보인다 — 측정하지 않는 동안 '집계합니다' 문구를 노출하지 않기 위해서다.
  * 2026-12-13 은실장: YJ 사이트는 GA4 등 분석을 하지 않는다 → 측정 ID 를 넣지 않는다. */
 (function () {
-  var MEASUREMENT_ID = 'G-XXXXXXXXXX';
+  var MEASUREMENT_ID = 'G-6RY71ZKGYV';
   if (MEASUREMENT_ID === 'G-XXXXXXXXXX' || !/^G-[A-Z0-9]{4,}$/.test(MEASUREMENT_ID)) return;
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
