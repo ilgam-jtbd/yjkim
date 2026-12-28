@@ -14,7 +14,7 @@
   const src = await (await fetch(doc + '?t=' + Date.now(), {cache:'no-store'})).text();
   const cap = '<script>window.__errs=[];addEventListener("error",function(e){var t=e.target;__errs.push(t&&t!==window&&(t.src||t.href)?"resource:"+(t.src||t.href):"js:"+e.message)},true);addEventListener("unhandledrejection",function(e){__errs.push("promise:"+e.reason)});var _ce=console.error;console.error=function(){__errs.push("console:"+[].join.call(arguments," "));_ce.apply(console,arguments)};<\/script>';
   let html = src.replace(/<head>/i, '<head>' + cap);
-  if (shot || q.get('noga')) html = html.replace('<script src="ga4.js" defer></script>', '');
+  if (shot || q.get('noga')) html = html.replace(/<script src="ga4\.js" defer><\/script>/, '');
   function mount(w, h){
     return new Promise(res => {
       const f = document.createElement('iframe');
