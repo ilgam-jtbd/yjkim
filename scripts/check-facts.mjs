@@ -46,14 +46,15 @@ for (const { k, v } of F.claims) {
 }
 
 // 4) 비공개 항목이 새어 나갔는가 (자문처 익명 유지)
-//    예외: facts.advisory 의 회사(시놀 · 대웅제약)는 index·resume 의 자문 항목에서만 공개한다 (2026-12).
+//    예외: facts.advisory 의 회사(시놀)는 index·resume 에서만 공개한다. converted(자문 → 정규직 전환) 항목은 직함 검사를 건너뛴다 (2026-12-28).
 for (const d of F.docs) {
   const allowAdv = ['index.html', 'resume.html'].includes(d);
   if (/SINOR|대웅개발|케어허브/i.test(bodies[d]) || (!allowAdv && /시놀/.test(bodies[d]))) {
     fail.push(`${d}: 비공개 대상(자문처·제휴사 실명)이 노출되었습니다`);
   }
   if (allowAdv) {
-    for (const { org } of F.advisory || []) {
+    for (const { org, converted } of F.advisory || []) {
+      if (converted) continue;
       // 자문처 이름 앞뒤 40자 안에 재직으로 읽히는 직함이 붙으면 실패
       const re = new RegExp(`[^]{0,40}${org}[^]{0,40}`, 'g');
       for (const m of bodies[d].match(re) || []) {

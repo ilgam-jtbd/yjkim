@@ -14,7 +14,7 @@
 
 ## 페이지
 
-- [포트폴리오](https://ilgam-jtbd.github.io/yjkim/): 사례 4건, 시니어 비즈니스 자문, AI 실무 교육 · 자문 · 자동화(3개 트랙), 신사업 BM 4개와 90일 파일럿, 자주 받는 질문 5개
+- [포트폴리오](https://ilgam-jtbd.github.io/yjkim/): 사례 4건, 시니어 라이프 플랫폼 시놀(자문 → 정규직 전환, 부사장), AI 실무 교육 · 자문 · 자동화(3개 트랙), 신사업 BM 4개와 90일 파일럿, 자주 받는 질문 5개
 - [경력 요약](https://ilgam-jtbd.github.io/yjkim/resume.html): 경력 연월, 특허 목록, 학력
 - [VELOR 사례 상세](https://ilgam-jtbd.github.io/yjkim/case-velor-ai.html): AI 교육 40강 · 실전 도구 31종 구축 기록(2026년 8월 기준)
 

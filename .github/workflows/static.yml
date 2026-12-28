@@ -45,7 +45,7 @@ jobs:
           cp index.html resume.html case-velor-ai.html cover-letter.html momois.html \
              sitemap.xml og-image.png .nojekyll _site/
           cp llms.txt ga4.js _site/
-          cp 김연재_이력서_2026.pdf _site/
+          # 김연재_이력서_2026.pdf 는 로컬 인쇄 검증용이라 배포하지 않는다 (2026-12-28: 삭제된 자문 문구가 남아 있고 사이트 어디서도 링크하지 않음)
           cp -R images _site/images
           cp insights.html _site/
           mkdir -p _site/insights
